@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vicente Matus, PhD | Ósmosis inversa en Santiago</title>
+  <meta name="description" content="Revisión técnica y de precios del mercado de ósmosis inversa residencial en Santiago, diciembre 2026. Equipos, repuestos, instalación, mantención, suscripciones y costo total a tres años." />
+  <link rel="canonical" href="https://vmatus.com/osmosis-santiago" />
+  <meta property="og:title" content="Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026)" />
+  <meta property="og:description" content="Revisión técnica y de precios: equipos, repuestos, instalación, mantención, suscripciones y costo total a tres años." />
+  <meta property="og:url" content="https://vmatus.com/osmosis-santiago" />
+  <meta property="og:type" content="article" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#0d0d0d">
+  <link rel="stylesheet" href="styles/icons.css" />
+  <link rel="stylesheet" href="styles/main-pages.css" />
+  <style>
+    :root { --page-accent: var(--c-teal); --page-accent-soft: var(--c-teal-soft); }
+    .download-card h2 { margin-bottom: 0.35rem; }
+    .download-card .section-sub { margin-bottom: 1rem; }
+    label.consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+    }
+    label.consent input[type="checkbox"] {
+      width: 1.05rem;
+      height: 1.05rem;
+      margin: 0.2rem 0 0;
+      padding: 0;
+      flex: 0 0 auto;
+      accent-color: var(--c-teal);
+    }
+    label.consent span {
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      font-weight: 400;
+      letter-spacing: 0;
+      text-transform: none;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+    .consent-note { margin: -0.2rem 0 0; }
+    #download-form[hidden] { display: none !important; }
+    #form-status:empty { display: none; }
+    #form-status.is-error { color: var(--c-red); font-size: 0.82rem; }
+    .btn:disabled { opacity: 0.55; cursor: wait; }
+    .btn:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--page-accent);
+      outline-offset: 2px;
+    }
+    .download-card.is-ready {
+      background: var(--c-teal-soft);
+      border-color: color-mix(in srgb, var(--c-teal) 32%, white);
+    }
+    .download-ready {
+      display: grid;
+      gap: 0.8rem;
+    }
+    .download-ready[hidden] { display: none !important; }
+    .download-ready h2 { margin: 0; font-size: 1.2rem; }
+    .download-ready p { margin: 0; color: var(--ink); font-size: 0.92rem; }
+    .download-ready a:not(.btn) { color: var(--c-teal); text-underline-offset: 0.15em; }
+  </style>
+  <script>
+    (function () {
+      var existing = null;
+      try { existing = localStorage.getItem('site-lang') || localStorage.getItem('cv-lang'); } catch (e) {}
+      window.__osmosisLangPref = (existing === 'en' || existing === 'es') ? existing : '';
+    })();
+  </script>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" aria-hidden="true" viewBox="0 0 180 180"><g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"><path d="M 22 38 L 50 138 L 78 38"/><path d="M 88 138 L 88 38 L 110 82 L 132 38 L 132 138"/><path d="M 150 72 L 150 138"/></g><circle fill="currentColor" cx="150" cy="42" r="9"/></svg>
+      <div class="brand-text">
+        <strong>Vicente Matus, PhD</strong>
+        <span>IDeTIC · ULPGC</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-es="Inicio">Home</a>
+<a href="cv.html">CV</a>
+<a href="publications.html" data-es="Publicaciones">Publications</a>
+<a href="courses.html" data-es="Cursos">Courses</a>
+<a href="donate.html" data-es="Donar">Donate</a>
+    </div>
+    <a href="contact.html" class="nav-cta" data-es="Contacto">Contact</a>
+    <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+      <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true" onclick="setSiteLang('en')" title="English">
+        <svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><rect width="60" height="30"/></clipPath><g clip-path="url(#ukc)"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 V30M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30M0,15 H60" stroke="#C8102E" stroke-width="6"/></g></svg>
+        EN
+      </button>
+      <button type="button" class="lang-btn" data-lang-btn="es" aria-pressed="false" onclick="setSiteLang('es')" title="Español">
+        <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#AA151B"/><rect y="10" width="60" height="20" fill="#F1BF00"/></svg>
+        ES
+      </button>
+    </div>
+    <button class="nav-hamburger" aria-label="Toggle navigation" onclick="document.getElementById('mobile-nav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="index.html" data-es="Inicio">Home</a>
+    <a href="cv.html">CV</a>
+    <a href="publications.html" data-es="Publicaciones">Publications</a>
+    <a href="courses.html" data-es="Cursos">Courses</a>
+    <a href="donate.html" data-es="Donar">Donate</a>
+    <a href="contact.html" class="mobile-nav-cta" data-es="Contacto">Contact</a>
+  </div>
+</nav>
+<main>
+  <div class="wrap">
+
+    <section class="shell hero compact">
+      <div class="eyebrow">Santiago · diciembre 2026</div>
+      <h1>Revisión del mercado de ósmosis inversa residencial en Santiago</h1>
+      <p class="lead">Revisión técnica y de precios del mercado de ósmosis inversa residencial en Santiago, diciembre 2026. El PDF compara equipos, repuestos, instalación, mantención, suscripciones y el costo total a tres años.</p>
+    </section>
+
+    <section class="shell section">
+      <div class="contact-grid">
+        <div>
+          <div class="section-kicker">PDF · 22 páginas</div>
+          <h2>Qué cubre el documento</h2>
+          <div class="mini-list" style="margin-top:1rem;">
+            <div class="mini-item">
+              <div class="mini-k">Equipos</div>
+              <div class="mini-v">Oferta residencial disponible en Santiago.</div>
+            </div>
+            <div class="mini-item">
+              <div class="mini-k">Repuestos</div>
+              <div class="mini-v">Cartuchos, membranas y consumibles.</div>
+            </div>
+            <div class="mini-item">
+              <div class="mini-k">Instalación</div>
+              <div class="mini-v">Puesta en marcha del equipo.</div>
+            </div>
+            <div class="mini-item">
+              <div class="mini-k">Mantención</div>
+              <div class="mini-v">Recambio y servicio.</div>
+            </div>
+            <div class="mini-item">
+              <div class="mini-k">Suscripciones</div>
+              <div class="mini-v">Planes de reposición o servicio.</div>
+            </div>
+            <div class="mini-item">
+              <div class="mini-k">Tres años</div>
+              <div class="mini-v">Costo total en ese plazo.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card download-card" id="download-card">
+          <form id="download-form" class="form-grid" novalidate>
+            <div>
+              <div class="section-kicker">Descarga</div>
+              <h2>Recibir el PDF</h2>
+              <p class="section-sub">El enlace aparece en esta página al enviar el formulario.</p>
+            </div>
+            <input type="hidden" name="access_key" value="f78f387c-5f7e-4a5e-8c09-cbc725cfe26c">
+            <input type="hidden" name="subject" value="Estudio Mercado RO Santiago - Descarga PDF">
+            <input type="hidden" name="source" value="Estudio Mercado RO Santiago - Descarga PDF">
+            <input type="hidden" name="message" value="Solicitud de descarga del PDF: Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026).">
+            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+            <div class="frow-2">
+              <label>
+                <span>Nombre, opcional</span>
+                <input type="text" name="name" id="name" autocomplete="name" maxlength="120" placeholder="Tu nombre" />
+              </label>
+              <label>
+                <span>Correo electrónico</span>
+                <input type="email" name="email" id="email" autocomplete="email" inputmode="email" maxlength="254" placeholder="tu@correo.com" required />
+              </label>
+            </div>
+            <label class="consent">
+              <input type="checkbox" name="consentimiento" id="consentimiento" value="Acepto recibir comunicaciones comerciales y novedades por correo electrónico." required aria-describedby="consent-note" />
+              <span>Acepto recibir comunicaciones comerciales y novedades por correo electrónico.</span>
+            </label>
+            <p id="consent-note" class="muted consent-note">La baja se pide respondiendo a cualquier mensaje.</p>
+            <div class="row-actions">
+              <button type="submit" class="btn" id="submit-btn">Recibir el PDF</button>
+              <span id="form-status" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+
+          <div id="download-ready" class="download-ready" hidden>
+            <h2>Registro listo</h2>
+            <p>Si la descarga no empieza sola, usa el botón.</p>
+            <div class="row-actions">
+              <a class="btn" id="pdf-link" href="/revision-mercado-osmosis-inversa-santiago-dic2026.pdf" download="revision-mercado-osmosis-inversa-santiago-dic2026.pdf">Descargar el PDF</a>
+            </div>
+            <p>Si compras un sistema de ósmosis inversa, comparte la experiencia: equipo elegido, precio pagado y resultado de la instalación o la mantención. Puedes escribir por la <a href="contact.html">página de contacto</a>.</p>
+          </div>
+          <noscript>
+            <p class="note">Esta página necesita JavaScript para registrar el correo y mostrar el PDF.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+<footer>
+  <div class="footer-inner">
+    <span class="footer-name">Vicente Matus, PhD</span>
+    <span data-es="IDeTIC · ULPGC · Las Palmas de Gran Canaria, España">IDeTIC · ULPGC · Las Palmas de Gran Canaria, Spain</span>
+    <div class="footer-links">
+      <a href="https://scholar.google.com/citations?user=Exjlq20AAAAJ" target="_blank" rel="noopener"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg> Scholar</a>
+      <a href="https://orcid.org/0000-0003-4262-3882" target="_blank" rel="noopener"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 17.629H5.667V7.062h1.702v10.567zm-.852-12.269a1.06 1.06 0 1 1 0-2.121 1.06 1.06 0 0 1 0 2.121zM18.525 17.629h-3.928V7.062h3.928c3.3 0 4.976 2.385 4.976 5.284 0 3.147-1.956 5.283-4.976 5.283zm-.223-9.046h-2.003v7.523h1.99c2.828 0 3.473-2.146 3.473-3.762 0-2.634-1.676-3.761-3.46-3.761z"/></svg> ORCID</a>
+      <a href="https://github.com/inventor-loco" target="_blank" rel="noopener"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</a>
+      <a href="https://www.linkedin.com/in/vicente-matus/" target="_blank" rel="noopener"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg> LinkedIn</a>
+      <a href="https://www.youtube.com/@inventorloco92" target="_blank" rel="noopener"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M21.582 6.186a2.506 2.506 0 0 0-1.768-1.768C18.254 4 12 4 12 4s-6.254 0-7.814.418a2.506 2.506 0 0 0-1.768 1.768C2 7.746 2 12 2 12s0 4.254.418 5.814a2.506 2.506 0 0 0 1.768 1.768C5.746 20 12 20 12 20s6.254 0 7.814-.418a2.506 2.506 0 0 0 1.768-1.768C22 16.254 22 12 22 12s0-4.254-.418-5.814zM10 15V9l5.2 3-5.2 3z"/></svg> YouTube</a>
+      <a href="https://www.researchgate.net/profile/Vicente-Matus" target="_blank" rel="noopener"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2zm-1.5 5h3.1c1.4 0 2.4.9 2.4 2.3 0 1-.5 1.8-1.3 2.2L16 16h-1.8l-1.6-4.2H10.5V16H9V7h1.5zm0 3.5h1.4c.8 0 1.3-.4 1.3-1.1 0-.7-.5-1.1-1.3-1.1H10.5V10.5z"/></svg> ResearchGate</a>
+      <a href="contact.html"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"><path d="M3 6 H21 V18 H3 Z M3 6 L12 13 L21 6"/></svg> <span data-es="Contacto">Contact</span></a>
+    </div>
+    <span class="footer-copy" data-es="&copy; Vicente Matus, IDeTIC-ULPGC, España">&copy; Vicente Matus, IDeTIC-ULPGC, Spain</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('download-form').addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const form = event.target;
+    const btn = document.getElementById('submit-btn');
+    const status = document.getElementById('form-status');
+    const email = document.getElementById('email');
+    const consent = document.getElementById('consentimiento');
+
+    const emailValue = email.value.trim();
+    email.setCustomValidity('');
+    if (!emailValue) {
+      email.setCustomValidity('Escribe un correo electrónico.');
+    } else if (!email.validity.valid) {
+      email.setCustomValidity('Ese correo no tiene un formato válido.');
+    }
+    consent.setCustomValidity(consent.checked
+      ? ''
+      : 'Marca la casilla para aceptar comunicaciones comerciales.');
+    if (!form.reportValidity()) return;
+
+    if (form.botcheck.checked) {
+      status.textContent = 'No se pudo registrar el correo. Revisa los datos e inténtalo de nuevo.';
+      status.className = 'is-error';
+      return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = 'Enviando';
+    status.textContent = '';
+    status.className = '';
+
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+      });
+      let data = {};
+      try { data = await res.json(); } catch (parseErr) { data = {}; }
+      if (!res.ok || !data.success) {
+        throw new Error('submit-failed');
+      }
+      form.hidden = true;
+      const ready = document.getElementById('download-ready');
+      document.getElementById('download-card').classList.add('is-ready');
+      ready.hidden = false;
+      const link = document.getElementById('pdf-link');
+      link.focus();
+      link.click();
+    } catch (err) {
+      status.textContent = 'No se pudo registrar el correo. Revisa la conexión e inténtalo de nuevo.';
+      status.className = 'is-error';
+      btn.disabled = false;
+      btn.textContent = 'Recibir el PDF';
+    }
+  });
+
+  document.getElementById('email').addEventListener('input', (event) => {
+    event.target.setCustomValidity('');
+  });
+  document.getElementById('consentimiento').addEventListener('change', (event) => {
+    event.target.setCustomValidity('');
+  });
+</script>
+<script src="scripts/site-lang.js"></script>
+<script>
+  (function () {
+    var pref = window.__osmosisLangPref || '';
+    if (pref !== 'en') {
+      window.setSiteLang('es');
+      if (!pref) {
+        try { localStorage.removeItem('site-lang'); } catch (e) {}
+      }
+    }
+    document.documentElement.lang = 'es';
+  })();
+</script>
+</body>
+</html>

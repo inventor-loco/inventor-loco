@@ -1,8 +1,10 @@
 {
   "redirects": [
-    { "source": "/bio/", "destination": "/bio", "permanent": false }
+    { "source": "/bio/", "destination": "/bio", "permanent": false },
+    { "source": "/osmosis-santiago/", "destination": "/osmosis-santiago", "permanent": false }
   ],
   "rewrites": [
-    { "source": "/bio", "destination": "/bio.html" }
+    { "source": "/bio", "destination": "/bio.html" },
+    { "source": "/osmosis-santiago", "destination": "/osmosis-santiago.html" }
   ]
 }
