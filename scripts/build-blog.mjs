@@ -1,0 +1,374 @@
+// Build the static blog from Markdown posts.
+// Media URLs resolve through blog/config.json mediaBaseUrl, overridden by MEDIA_BASE_URL.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const postsDir = path.join(root, 'blog', 'posts');
+const config = JSON.parse(fs.readFileSync(path.join(root, 'blog', 'config.json'), 'utf8'));
+const mediaBaseUrl = String(process.env.MEDIA_BASE_URL || config.mediaBaseUrl || '').replace(/\/+$/, '');
+const siteUrl = String(config.siteUrl || 'https://vmatus.com').replace(/\/+$/, '');
+
+const MEDIA_EXT = /\.(pdf|png|jpe?g|webp|gif|svg|mp4|webm)$/i;
+
+export function resolveMediaUrl(file, base = mediaBaseUrl) {
+  if (!file) return '';
+  if (/^https?:\/\//i.test(file)) return file;
+  const clean = String(file).replace(/^\/+/, '');
+  const prefix = String(base || '').replace(/\/+$/, '');
+  return prefix ? `${prefix}/${clean}` : `/${clean}`;
+}
+
+function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function unquote(value) {
+  const text = value.trim();
+  if ((text.startsWith('"') && text.endsWith('"')) || (text.startsWith("'") && text.endsWith("'"))) {
+    return text.slice(1, -1);
+  }
+  return text;
+}
+
+function parseFrontmatter(raw, filename) {
+  if (!raw.startsWith('---\n')) throw new Error(`${filename}: missing frontmatter`);
+  const end = raw.indexOf('\n---\n', 4);
+  if (end < 0) throw new Error(`${filename}: unterminated frontmatter`);
+  const data = {};
+  let nest = null;
+  for (const line of raw.slice(4, end).split('\n')) {
+    if (!line.trim()) continue;
+    const nested = line.match(/^ {2}([A-Za-z0-9_]+):\s*(.*)$/);
+    if (nested) {
+      if (!nest || typeof data[nest] !== 'object') throw new Error(`${filename}: nested key without parent`);
+      data[nest][nested[1]] = unquote(nested[2]);
+      continue;
+    }
+    const match = line.match(/^([A-Za-z0-9_]+):\s*(.*)$/);
+    if (!match) throw new Error(`${filename}: bad frontmatter line: ${line}`);
+    if (match[2] === '') {
+      data[match[1]] = {};
+      nest = match[1];
+    } else {
+      data[match[1]] = unquote(match[2]);
+      nest = null;
+    }
+  }
+  return { data, body: raw.slice(end + 5) };
+}
+
+function resolveHref(href) {
+  if (/^(https?:|mailto:|#|\/)/i.test(href)) return href;
+  if (MEDIA_EXT.test(href.split('?')[0])) return resolveMediaUrl(href);
+  return href;
+}
+
+function inline(text) {
+  let html = escapeHtml(text);
+  html = html.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_, alt, href) => {
+    return `<img src="${escapeHtml(resolveHref(href))}" alt="${alt}">`;
+  });
+  html = html.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, href) => {
+    return `<a href="${escapeHtml(resolveHref(href))}">${label}</a>`;
+  });
+  html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  return html;
+}
+
+function renderMarkdown(markdown) {
+  const lines = markdown.replace(/\r\n/g, '\n').split('\n');
+  const out = [];
+  let para = [];
+  let list = null;
+
+  function flushPara() {
+    if (!para.length) return;
+    out.push(`<p>${inline(para.join(' '))}</p>`);
+    para = [];
+  }
+  function flushList() {
+    if (!list) return;
+    out.push(`<ul>${list.map((item) => `<li>${inline(item)}</li>`).join('')}</ul>`);
+    list = null;
+  }
+
+  for (const line of lines) {
+    if (!line.trim()) {
+      flushPara();
+      flushList();
+      continue;
+    }
+    const heading = line.match(/^(#{2,3})\s+(.+)$/);
+    if (heading) {
+      flushPara();
+      flushList();
+      const level = heading[1].length;
+      out.push(`<h${level}>${inline(heading[2])}</h${level}>`);
+      continue;
+    }
+    const item = line.match(/^[-*]\s+(.+)$/);
+    if (item) {
+      flushPara();
+      if (!list) list = [];
+      list.push(item[1]);
+      continue;
+    }
+    flushList();
+    para.push(line.trim());
+  }
+  flushPara();
+  flushList();
+  return out.join('\n');
+}
+
+function accessKey() {
+  const contact = fs.readFileSync(path.join(root, 'contact.html'), 'utf8');
+  const match = contact.match(/name="access_key" value="([^"]+)"/);
+  if (!match) throw new Error('contact.html is missing the Web3Forms access key');
+  return match[1];
+}
+
+function chrome(activeBlog) {
+  const blogClass = activeBlog ? ' class="active"' : '';
+  return `<nav>
+  <div class="nav-inner">
+    <a href="/" class="brand">
+      <svg class="brand-mark" aria-hidden="true" viewBox="0 0 180 180"><g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"><path d="M 22 38 L 50 138 L 78 38"/><path d="M 88 138 L 88 38 L 110 82 L 132 38 L 132 138"/><path d="M 150 72 L 150 138"/></g><circle fill="currentColor" cx="150" cy="42" r="9"/></svg>
+      <div class="brand-text">
+        <strong>Vicente Matus, PhD</strong>
+        <span>IDeTIC · ULPGC</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="/" data-es="Inicio">Home</a>
+      <a href="/cv.html">CV</a>
+      <a href="/publications.html" data-es="Publicaciones">Publications</a>
+      <a href="/courses.html" data-es="Cursos">Courses</a>
+      <a href="/blog"${blogClass}>Blog</a>
+      <a href="/donate.html" data-es="Donar">Donate</a>
+    </div>
+    <a href="/contact" class="nav-cta" data-es="Contacto">Contact</a>
+    <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+      <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true" onclick="setSiteLang('en')" title="English">
+        <svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><rect width="60" height="30"/></clipPath><g clip-path="url(#ukc)"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 V30M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30M0,15 H60" stroke="#C8102E" stroke-width="6"/></g></svg>
+        EN
+      </button>
+      <button type="button" class="lang-btn" data-lang-btn="es" aria-pressed="false" onclick="setSiteLang('es')" title="Español">
+        <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#AA151B"/><rect y="10" width="60" height="20" fill="#F1BF00"/></svg>
+        ES
+      </button>
+    </div>
+    <button class="nav-hamburger" aria-label="Toggle navigation" onclick="document.getElementById('mobile-nav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="/" data-es="Inicio">Home</a>
+    <a href="/cv.html">CV</a>
+    <a href="/publications.html" data-es="Publicaciones">Publications</a>
+    <a href="/courses.html" data-es="Cursos">Courses</a>
+    <a href="/blog"${blogClass}>Blog</a>
+    <a href="/donate.html" data-es="Donar">Donate</a>
+    <a href="/contact" class="mobile-nav-cta" data-es="Contacto">Contact</a>
+  </div>
+</nav>`;
+}
+
+function footer() {
+  return `<footer>
+  <div class="footer-inner">
+    <span class="footer-name">Vicente Matus, PhD</span>
+    <span data-es="IDeTIC · ULPGC · Las Palmas de Gran Canaria, España">IDeTIC · ULPGC · Las Palmas de Gran Canaria, Spain</span>
+    <div class="footer-links">
+      <a href="/blog">Blog</a>
+      <a href="/contact"><span data-es="Contacto">Contact</span></a>
+    </div>
+    <span class="footer-copy" data-es="&copy; Vicente Matus, IDeTIC-ULPGC, España">&copy; Vicente Matus, IDeTIC-ULPGC, Spain</span>
+  </div>
+</footer>`;
+}
+
+function pageShell({ lang, title, description, canonical, body }) {
+  return `<!DOCTYPE html>
+<html lang="${escapeHtml(lang)}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${escapeHtml(title)}</title>
+  <meta name="description" content="${escapeHtml(description)}" />
+  <link rel="canonical" href="${escapeHtml(canonical)}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0d0d0d">
+  <link rel="stylesheet" href="/styles/icons.css" />
+  <link rel="stylesheet" href="/styles/main-pages.css" />
+  <link rel="stylesheet" href="/styles/blog.css" />
+</head>
+<body>
+${chrome(true)}
+${body}
+${footer()}
+<script>window.BLOG_MEDIA_BASE = ${JSON.stringify(mediaBaseUrl)};</script>
+<script src="/scripts/site-lang.js"></script>
+<script src="/scripts/blog-download.js"></script>
+</body>
+</html>
+`;
+}
+
+function downloadBlock(download, key) {
+  const file = download.file;
+  const filename = file.split('/').pop();
+  const href = resolveMediaUrl(file);
+  return `<div class="card download-card" id="download-card">
+  <form id="download-form" class="form-grid" novalidate>
+    <div>
+      <div class="section-kicker">Descarga</div>
+      <h2>Recibir el PDF</h2>
+      <p class="section-sub">El enlace aparece en esta página al enviar el formulario.</p>
+    </div>
+    <input type="hidden" name="access_key" value="${escapeHtml(key)}">
+    <input type="hidden" name="subject" value="${escapeHtml(download.subject || '')}">
+    <input type="hidden" name="source" value="${escapeHtml(download.source || download.subject || '')}">
+    <input type="hidden" name="message" value="${escapeHtml(download.message || 'Solicitud de descarga.')}">
+    <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+    <div class="frow-2">
+      <label>
+        <span>Nombre, opcional</span>
+        <input type="text" name="name" id="name" autocomplete="name" maxlength="120" placeholder="Tu nombre" />
+      </label>
+      <label>
+        <span>Correo electrónico</span>
+        <input type="email" name="email" id="email" autocomplete="email" inputmode="email" maxlength="254" placeholder="tu@correo.com" required />
+      </label>
+    </div>
+    <label class="consent">
+      <input type="checkbox" name="consentimiento" id="consentimiento" value="Acepto recibir comunicaciones comerciales y novedades por correo electrónico." required aria-describedby="consent-note" />
+      <span>Acepto recibir comunicaciones comerciales y novedades por correo electrónico.</span>
+    </label>
+    <p id="consent-note" class="muted consent-note">La baja se pide respondiendo a cualquier mensaje.</p>
+    <div class="row-actions">
+      <button type="submit" class="btn" id="submit-btn">Recibir el PDF</button>
+      <span id="form-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+  <div id="download-ready" class="download-ready" hidden>
+    <h2>Registro listo</h2>
+    <p>Si la descarga no empieza sola, usa el botón.</p>
+    <div class="row-actions">
+      <a class="btn" id="pdf-link" href="${escapeHtml(href)}" data-media-file="${escapeHtml(file)}" download="${escapeHtml(filename)}">Descargar el PDF</a>
+    </div>
+    <p>Si compras un sistema de ósmosis inversa, comparte el modelo, el precio pagado y cómo fue la instalación o la mantención. Puedes escribir por la <a href="/contact">página de contacto</a>.</p>
+  </div>
+  <noscript>
+    <p class="note">Esta página necesita JavaScript para registrar el correo y mostrar el PDF.</p>
+  </noscript>
+</div>`;
+}
+
+function formatDate(iso, lang) {
+  const [year, month, day] = iso.split('-').map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return new Intl.DateTimeFormat(lang === 'es' ? 'es-CL' : 'en-GB', {
+    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'
+  }).format(date);
+}
+
+function loadPosts() {
+  const files = fs.readdirSync(postsDir).filter((name) => name.endsWith('.md')).sort();
+  const posts = files.map((filename) => {
+    const raw = fs.readFileSync(path.join(postsDir, filename), 'utf8');
+    if (raw.includes('\u2014')) throw new Error(`${filename}: em dash is not allowed`);
+    const { data, body } = parseFrontmatter(raw, filename);
+    for (const key of ['title', 'slug', 'date', 'summary', 'language']) {
+      if (!data[key]) throw new Error(`${filename}: missing ${key}`);
+    }
+    if (body.includes('\u2014') || String(data.title).includes('\u2014') || String(data.summary).includes('\u2014')) {
+      throw new Error(`${filename}: em dash is not allowed`);
+    }
+    return { filename, data, body, html: renderMarkdown(body) };
+  });
+  posts.sort((a, b) => String(b.data.date).localeCompare(String(a.data.date)));
+  return posts;
+}
+
+function writeIndex(posts) {
+  const items = posts.map((post) => {
+    const href = `/blog/${post.data.slug}`;
+    return `<article class="blog-item">
+      <div class="blog-date">${escapeHtml(formatDate(post.data.date, post.data.language))}</div>
+      <h2><a href="${escapeHtml(href)}">${escapeHtml(post.data.title)}</a></h2>
+      <p>${escapeHtml(post.data.summary)}</p>
+    </article>`;
+  }).join('\n');
+
+  const html = pageShell({
+    lang: 'es',
+    title: 'Vicente Matus, PhD | Blog',
+    description: 'Notas técnicas y revisiones.',
+    canonical: `${siteUrl}/blog`,
+    body: `<main>
+  <div class="wrap">
+    <section class="shell hero compact">
+      <div class="eyebrow">Blog</div>
+      <h1>Notas técnicas</h1>
+      <p class="lead">Textos breves sobre agua, ingeniería aplicada y mediciones.</p>
+    </section>
+    <section class="shell section">
+      <div class="blog-list">
+        ${items || '<p class="muted">Todavía no hay notas publicadas.</p>'}
+      </div>
+    </section>
+  </div>
+</main>`
+  });
+  fs.writeFileSync(path.join(root, 'blog', 'index.html'), html);
+}
+
+function writePost(post, key) {
+  const cover = post.data.cover
+    ? `<img class="post-cover" src="${escapeHtml(resolveMediaUrl(post.data.cover))}" alt="">`
+    : '';
+  const download = post.data.download && post.data.download.file
+    ? downloadBlock(post.data.download, key)
+    : '';
+  const canonical = `${siteUrl}/blog/${post.data.slug}`;
+  const html = pageShell({
+    lang: post.data.language,
+    title: `Vicente Matus, PhD | ${post.data.title}`,
+    description: post.data.summary,
+    canonical,
+    body: `<main>
+  <div class="wrap">
+    <article class="shell section">
+      <p class="post-meta">${escapeHtml(formatDate(post.data.date, post.data.language))}</p>
+      <h1>${escapeHtml(post.data.title)}</h1>
+      <p class="lead">${escapeHtml(post.data.summary)}</p>
+      ${cover}
+      <div class="post-body">
+${post.html}
+      </div>
+      ${download}
+    </article>
+  </div>
+</main>`
+  });
+  fs.writeFileSync(path.join(root, 'blog', `${post.data.slug}.html`), html);
+}
+
+const posts = loadPosts();
+const key = accessKey();
+fs.mkdirSync(path.join(root, 'blog'), { recursive: true });
+writeIndex(posts);
+for (const post of posts) writePost(post, key);
+console.log(`Built ${posts.length} post(s). mediaBaseUrl=${mediaBaseUrl || '(site root)'}`);
