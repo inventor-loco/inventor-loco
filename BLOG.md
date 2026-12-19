@@ -42,7 +42,7 @@ node scripts/build-blog.mjs
 
 4. Commit the Markdown file and the generated HTML.
 
-Vercel runs the same build from `vercel.json`, so a Markdown commit is enough for deploy. The generated HTML is also committed so the pages exist if the site is served as plain files.
+Vercel runs the same build from `vercel.json`, so a Markdown commit is enough for deploy. `outputDirectory` is `.` so Vercel serves the repository root after that build. The generated HTML is also committed so the pages exist if the site is served as plain files.
 
 The index at `/blog` lists posts newest first. A post is served at `/blog/<slug>`.
 
