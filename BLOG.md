@@ -52,22 +52,32 @@ Photos, PDFs, and other files stay in this repository for now. The current marke
 
 `revision-mercado-osmosis-inversa-santiago-dic2026.pdf`
 
-New files can also go in `media/`. In frontmatter and in Markdown, write the path relative to the media root, without a leading slash:
+New files can also go in `media/`. In frontmatter and in Markdown, write the path as it sits in the repository, without a leading slash:
 
 ```md
-cover: foto-portada.jpg
+cover: media/blog/santiago-agua/foto.jpg
 download:
   file: revision-mercado-osmosis-inversa-santiago-dic2026.pdf
 ```
 
-A Markdown image or a link to a media file uses the same relative path: `![Esquema](esquema.png)`.
+A Markdown image uses the same relative path. Add the caption in quotes after the path:
+
+```md
+![Texto alternativo](media/blog/santiago-agua/foto.jpg "Pie de foto y fuente.")
+```
+
+The build turns that line into a `<figure>` with a `<figcaption>`. A Markdown table written with `|` columns becomes a table inside a horizontally scrollable wrapper.
 
 All of those paths are resolved in one place:
 
 - `blog/config.json` field `mediaBaseUrl`
 - environment variable `MEDIA_BASE_URL`, which overrides the config when the build runs
 
-An empty `mediaBaseUrl` means the file is served from this site. `revision-mercado-osmosis-inversa-santiago-dic2026.pdf` becomes `/revision-mercado-osmosis-inversa-santiago-dic2026.pdf`.
+The `media/` prefix is part of the path. It is not removed.
+
+An empty `mediaBaseUrl` serves the file from this site. `media/blog/santiago-agua/foto.jpg` becomes `/media/blog/santiago-agua/foto.jpg`. `revision-mercado-osmosis-inversa-santiago-dic2026.pdf` becomes `/revision-mercado-osmosis-inversa-santiago-dic2026.pdf`.
+
+A non-empty `mediaBaseUrl` keeps the same relative path. `https://media.example.com/inventorloco` plus `media/blog/santiago-agua/foto.jpg` becomes `https://media.example.com/inventorloco/media/blog/santiago-agua/foto.jpg`.
 
 ## Move media to an external bucket
 

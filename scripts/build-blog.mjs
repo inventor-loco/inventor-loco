@@ -78,7 +78,48 @@ function inline(text) {
     return `<a href="${escapeHtml(resolveHref(href))}">${label}</a>`;
   });
   html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  html = html.replace(/\*([^*]+)\*/g, '<em>$1</em>');
   return html;
+}
+
+function splitTableRow(line) {
+  const trimmed = line.trim().replace(/^\|/, '').replace(/\|$/, '');
+  return trimmed.split('|').map((cell) => cell.trim());
+}
+
+function isTableSeparator(line) {
+  const cells = splitTableRow(line);
+  return cells.length > 0 && cells.every((cell) => /^:?-{3,}:?$/.test(cell));
+}
+
+function tableAlign(cell) {
+  const right = cell.endsWith(':');
+  const left = cell.startsWith(':');
+  if (right && left) return 'center';
+  if (right) return 'right';
+  return 'left';
+}
+
+function renderTable(rows) {
+  const aligns = splitTableRow(rows[1]).map(tableAlign);
+  const head = splitTableRow(rows[0]).map((cell, index) => {
+    const align = aligns[index] || 'left';
+    return `<th style="text-align:${align}">${inline(cell)}</th>`;
+  }).join('');
+  const body = rows.slice(2).map((row) => {
+    const cells = splitTableRow(row).map((cell, index) => {
+      const align = aligns[index] || 'left';
+      return `<td style="text-align:${align}">${inline(cell)}</td>`;
+    }).join('');
+    return `<tr>${cells}</tr>`;
+  }).join('');
+  return `<div class="table-scroll"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
+}
+
+function renderFigure(alt, href, caption) {
+  const src = escapeHtml(resolveHref(href));
+  const captionHtml = caption ? `<figcaption>${inline(caption)}</figcaption>` : '';
+  return `<figure><img src="${src}" alt="${escapeHtml(alt)}">${captionHtml}</figure>`;
 }
 
 function renderMarkdown(markdown) {
@@ -97,19 +138,40 @@ function renderMarkdown(markdown) {
     out.push(`<ul>${list.map((item) => `<li>${inline(item)}</li>`).join('')}</ul>`);
     list = null;
   }
+  function flushAll() {
+    flushPara();
+    flushList();
+  }
 
-  for (const line of lines) {
+  for (let i = 0; i < lines.length; i += 1) {
+    const line = lines[i];
     if (!line.trim()) {
-      flushPara();
-      flushList();
+      flushAll();
       continue;
     }
     const heading = line.match(/^(#{2,3})\s+(.+)$/);
     if (heading) {
-      flushPara();
-      flushList();
+      flushAll();
       const level = heading[1].length;
       out.push(`<h${level}>${inline(heading[2])}</h${level}>`);
+      continue;
+    }
+    const figure = line.trim().match(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)$/);
+    if (figure) {
+      flushAll();
+      out.push(renderFigure(figure[1], figure[2], figure[3] || ''));
+      continue;
+    }
+    if (line.trim().startsWith('|') && i + 1 < lines.length && isTableSeparator(lines[i + 1])) {
+      flushAll();
+      const rows = [line, lines[i + 1]];
+      i += 2;
+      while (i < lines.length && lines[i].trim().startsWith('|')) {
+        rows.push(lines[i]);
+        i += 1;
+      }
+      i -= 1;
+      out.push(renderTable(rows));
       continue;
     }
     const item = line.match(/^[-*]\s+(.+)$/);
@@ -122,8 +184,7 @@ function renderMarkdown(markdown) {
     flushList();
     para.push(line.trim());
   }
-  flushPara();
-  flushList();
+  flushAll();
   return out.join('\n');
 }
 

@@ -28,26 +28,78 @@
   color: var(--ink3);
   margin: 0 0 0.8rem;
 }
-.post-body { max-width: 42rem; }
+.post-body { max-width: none; }
 .post-body h2 {
   margin: 1.7rem 0 0.55rem;
   font-size: 1.22rem;
   line-height: 1.25;
+  max-width: 46rem;
 }
 .post-body p, .post-body li {
   color: var(--ink);
   font-size: 0.98rem;
   line-height: 1.65;
 }
+.post-body p, .post-body ul, .post-body ol { max-width: 46rem; }
 .post-body p { margin: 0 0 0.85rem; }
 .post-body ul, .post-body ol { margin: 0 0 0.85rem; padding-left: 1.2rem; }
-.post-body a { text-decoration: underline; text-underline-offset: 0.15em; }
+.post-body a { text-decoration: underline; text-underline-offset: 0.15em; overflow-wrap: anywhere; }
+.post-body figure {
+  margin: 0.4rem 0 1.1rem;
+  max-width: 52rem;
+}
+.post-body figure img,
 .post-body img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: 34rem;
   height: auto;
-  margin: 0.4rem 0 1rem;
   border: 1px solid var(--rule);
+  background: white;
+}
+.post-body figcaption {
+  margin-top: 0.45rem;
+  color: var(--ink2);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  max-width: 46rem;
+}
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 0.2rem 0 0.55rem;
+  border: 1px solid var(--rule);
+}
+.post-body table {
+  width: 100%;
+  min-width: 40rem;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+.post-body th, .post-body td {
+  padding: 0.45rem 0.6rem;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+  color: var(--ink);
+}
+.post-body th {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink2);
+  background: var(--soft);
+}
+.post-body tbody tr:last-child td { border-bottom: none; }
+.table-note {
+  max-width: 46rem;
+  margin: 0 0 1rem;
+  color: var(--ink2);
+  font-size: 0.84rem;
+  line-height: 1.5;
 }
 .post-cover {
   display: block;
