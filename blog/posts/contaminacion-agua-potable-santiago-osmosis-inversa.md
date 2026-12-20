@@ -1,8 +1,8 @@
 ---
-title: Contaminación del agua potable en Santiago y sistemas de ósmosis inversa
+title: Contaminación del agua potable en la cuenca del río Mapocho y sistemas de ósmosis inversa
 slug: contaminacion-agua-potable-santiago-osmosis-inversa
 date: 2026-12-19
-summary: El derrame de Los Bronces alcanzó la cuenca del Mapocho, el abastecimiento de Lo Barnechea, Vitacura y Las Condes, y el riego regional. El caso de Flint muestra por qué conviene que verifiques el agua que bebes.
+summary: El derrame de Los Bronces alcanzó la cuenca del río Mapocho, subcuenca del río Maipo, en la Región Metropolitana. En la provincia de Santiago, las plantas detenidas de Aguas Cordillera abastecen Lo Barnechea, Vitacura y Las Condes. El cierre de 19 canales de riego del río Mapocho en la Región Metropolitana alcanza zonas agrícolas y aguas abajo. El caso de Flint muestra por qué conviene verificar el agua que consumimos.
 language: es
 download:
   file: revision-mercado-osmosis-inversa-santiago-dic2026.pdf
@@ -15,17 +15,17 @@ download:
 
 El 25 de noviembre de 2026, un rebalse de solución ácida con manganeso desde la faena Los Bronces, de Anglo American, alcanzó el estero San Francisco, afluente del río Mapocho.
 
-![Cauce del río Mapocho en Santiago con el edificio Costanera Center al fondo.](media/blog/santiago-agua/santiago-los-bronces-mapocho.jpg "Río Mapocho en Santiago. Las descargas desde la faena Los Bronces hacia el estero San Francisco elevaron el manganeso en el cauce y obligaron a detener seis plantas de potabilización de Aguas Cordillera entre noviembre y diciembre de 2026. Fuente: Hans Scott / Agencia Uno, publicado en CIPER Chile (17 dic. 2026).")
+![Cauce urbano del río Mapocho en la Región Metropolitana, con el edificio Costanera Center al fondo.](media/blog/santiago-agua/santiago-los-bronces-mapocho.jpg "Río Mapocho en la Región Metropolitana. Las descargas desde la faena Los Bronces hacia el estero San Francisco elevaron el manganeso en el cauce y obligaron a detener seis plantas de potabilización de Aguas Cordillera entre noviembre y diciembre de 2026. Fuente: Hans Scott / Agencia Uno, publicado en CIPER Chile (17 dic. 2026).")
 
-## Zona afectada por el derrame de Los Bronces
+## Zona afectada: cuenca del río Mapocho y Región Metropolitana
 
-La zona afectada no es solo el centro de Santiago. La faena Los Bronces está en Lo Barnechea. Las descargas llegaron al estero San Francisco y al río Mapocho.
+La zona afectada es la cuenca del río Mapocho, subcuenca del río Maipo, en la Región Metropolitana. La faena Los Bronces está en Lo Barnechea, provincia de Santiago. Las descargas llegaron al estero San Francisco y al río Mapocho.
 
-Las seis plantas detenidas de Aguas Cordillera abastecen habitualmente a sectores de Lo Barnechea, Vitacura y Las Condes. En esas tres comunas el suministro se mantuvo con agua del río Maipo y de fuentes subterráneas. El resto de la ciudad se abastece principalmente desde la cuenca del Maipo.
+Las seis plantas detenidas de Aguas Cordillera abastecen habitualmente a sectores de Lo Barnechea, Vitacura y Las Condes, en la provincia de Santiago. En esas tres comunas el suministro se mantuvo con agua del río Maipo y de fuentes subterráneas. El resto de la Región Metropolitana se abastece principalmente desde la cuenca del Maipo.
 
-El 19 de diciembre de 2026 el Gobierno decretó alerta sanitaria en la Región Metropolitana y ordenó cerrar las bocatomas de los 19 canales de riego de las secciones del Mapocho. El río también aporta agua de riego a la zona poniente. La Sociedad Nacional de Agricultura advirtió que cerca de 32 mil hectáreas dependen de ese riego. El cierre de las bocatomas no demuestra, por sí solo, que los cultivos hayan quedado contaminados. Sí muestra que la zona afectada incluye el riego agrícola, y no solo el agua de la llave en el sector oriente.
+El 19 de diciembre de 2026 el Gobierno decretó alerta sanitaria en la Región Metropolitana y ordenó cerrar las bocatomas de los 19 canales de riego del río Mapocho en la Región Metropolitana. Esos canales conectan el cauce con zonas agrícolas y con áreas aguas abajo. La Sociedad Nacional de Agricultura advirtió que cerca de 32 mil hectáreas dependen de ese riego. El cierre de las bocatomas no demuestra, por sí solo, que los cultivos hayan quedado contaminados. Sí muestra que la zona afectada incluye el riego agrícola y las áreas aguas abajo, además del agua de la llave en la provincia de Santiago.
 
-![Mapa satelital de la cuenca alta y media del río Mapocho desde la faena minera Los Bronces hasta Santiago, mostrando el estero San Francisco, la confluencia en La Ermita y Corral Quemado, la planta San Antonio de Aguas Cordillera y los límites comunales de Lo Barnechea, Vitacura y Las Condes.](media/blog/santiago-agua/mapa-cuenca-mapocho-satelital.png "Mapa satelital de la cuenca alta y media del río Mapocho: recorrido desde la faena minera Los Bronces (Anglo American) por el estero o río San Francisco hasta la confluencia en La Ermita y Corral Quemado, la planta San Antonio de Aguas Cordillera y las comunas de Lo Barnechea, Vitacura y Las Condes, junto al tramo urbano donde se cerraron 19 canales de riego el 19 de diciembre de 2026. Fuentes: imágenes satelitales de Esri, Maxar y Earthstar Geographics; hidrografía y límites comunales de OpenStreetMap; datos de contingencia de SMA, Aguas Andinas y SENAPRED (nov.-dic. 2026).")
+![Mapa satelital de la cuenca alta y media del río Mapocho en la Región Metropolitana, desde la faena minera Los Bronces hasta el curso medio, mostrando el estero San Francisco, la confluencia en La Ermita y Corral Quemado, la planta San Antonio de Aguas Cordillera y los límites comunales de Lo Barnechea, Vitacura y Las Condes.](media/blog/santiago-agua/mapa-cuenca-mapocho-satelital.png "Mapa satelital de la cuenca alta y media del río Mapocho en la Región Metropolitana: recorrido desde la faena minera Los Bronces (Anglo American) por el estero o río San Francisco hasta la confluencia en La Ermita y Corral Quemado, la planta San Antonio de Aguas Cordillera y las comunas de Lo Barnechea, Vitacura y Las Condes, en la provincia de Santiago, junto a los 19 canales de riego del río Mapocho en la Región Metropolitana cerrados el 19 de diciembre de 2026. Fuentes: imágenes satelitales de Esri, Maxar y Earthstar Geographics; hidrografía y límites comunales de OpenStreetMap; datos de contingencia de SMA, Aguas Andinas y SENAPRED (nov.-dic. 2026).")
 
 ## Mediciones de manganeso y plantas de tratamiento detenidas
 
@@ -70,19 +70,19 @@ Fuentes: U.S. EPA (Lead and Copper Rule); Virginia Tech Flint Water Study (repor
 
 ## Verificación y tratamiento del agua en el punto de consumo
 
-Si confías en el agua potable municipal sin verificarla ni tratarla en el punto de uso, puedes quedar expuesto a metales pesados y a daños de salud de larga duración. La declaración oficial describe la red. Esa declaración no reemplaza una medición tuya ni una barrera en la llave donde bebes el agua.
+Si confiamos en el agua potable municipal sin verificarla ni tratarla en el punto de uso, podemos quedar expuestos a metales pesados y a daños de salud de larga duración. La declaración oficial describe la red. Esa declaración no reemplaza una medición en nuestros hogares ni una barrera en la llave donde consumimos el agua.
 
-> Resolver el agua en tu casa es la acción que tienes en tus manos. Los productos que consumes en supermercados y restoranes todavía están expuestos.
+> Resolver el agua en nuestros hogares es la acción que tenemos a mano. Los productos que consumimos en supermercados y restoranes todavía están expuestos.
 
 ## Ósmosis inversa residencial y metales pesados
 
-La ósmosis inversa residencial es una tecnología de membrana probada para reducir metales pesados disueltos, entre ellos manganeso y plomo, y otros contaminantes disueltos en el punto de consumo. El resultado depende del equipo, de la instalación y de la mantención. No sustituye la información de la sanitaria ni de la SISS. Te agrega una barrera en el punto donde bebes el agua.
+La ósmosis inversa residencial es una tecnología de membrana probada para reducir metales pesados disueltos, entre ellos manganeso y plomo, y otros contaminantes disueltos en el punto de consumo. El resultado depende del equipo, de la instalación y de la mantención. No sustituye la información de la sanitaria ni de la SISS. Nos agrega una barrera en el punto donde consumimos el agua.
 
 ![Sistema residencial de ósmosis inversa de cinco etapas con tres carcasas estándar de 10 pulgadas, membrana, estanque hidroneumático y llave dedicada.](media/blog/santiago-agua/sistema-osmosis-inversa-residencial.jpg "Equipo residencial de ósmosis inversa de 5 etapas con carcasas estándar de 10 pulgadas, estanque hidroneumático y llave dedicada para agua purificada. Fuente: Texpro Hogar (texprohogar.cl).")
 
-## Revisión del mercado de ósmosis inversa residencial en Santiago
+## Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026)
 
-En la revisión de diciembre de 2026 comparo equipos, repuestos, instalación, mantención, suscripciones y el costo total a tres años. El PDF tiene 28 páginas.
+La revisión de diciembre de 2026 compara equipos, repuestos, instalación, mantención, suscripciones y el costo total a tres años. El PDF tiene 28 páginas.
 
 | Alternativa (horizonte 36 meses) | Modalidad | Equipo + instalación (CLP) | Repuestos o cuotas 3 años (CLP) | Costo total 3 años (CLP) | Equivalente mensual (CLP) |
 |---|---|---:|---:|---:|---:|
@@ -96,9 +96,9 @@ En la revisión de diciembre de 2026 comparo equipos, repuestos, instalación, m
 | Fontus Direct Flow RO ($22.000/mes) | Suscripción RO | $0 | $792.000 | $792.000 | $22.000 |
 | Maihue Greenbio Rebalance RO ($28.205/mes PAT + $20.000 inst.) | Suscripción RO | $20.000 | $1.015.380 | $1.035.380 | $28.761 |
 
-Supuestos de recambio autogestionado para formato estándar de 10 pulgadas (3 años): 2 kits anuales de 3 prefiltros ($12.690 c/u), 1 postfiltro anual ($10.000) y 1 membrana 75 GPD en el año 2 ($20.990), total $127.130. Formato Vigahome: 1 kit anual de prefiltros ($29.990) y 1 membrana al año 2 ($29.990), total $119.960. Fuente: Revisión del mercado de ósmosis inversa residencial en Santiago (dic. 2026), precios públicos verificados en Chile (CLP IVA incluido).
+Supuestos de recambio autogestionado para formato estándar de 10 pulgadas (3 años): 2 kits anuales de 3 prefiltros ($12.690 c/u), 1 postfiltro anual ($10.000) y 1 membrana 75 GPD en el año 2 ($20.990), total $127.130. Formato Vigahome: 1 kit anual de prefiltros ($29.990) y 1 membrana al año 2 ($29.990), total $119.960. Fuente: Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026), precios públicos verificados en Chile (CLP IVA incluido).
 
-![Gráfico de barras horizontales apiladas comparando el costo total a 3 años en Santiago de equipos propios de ósmosis inversa con instalación y repuestos (entre 277.110 y 369.940 pesos chilenos) frente a compra con servicio técnico (519.900 pesos) y suscripciones mensuales de ósmosis inversa (entre 608.400 y 1.035.380 pesos).](media/blog/santiago-agua/grafico-costo-3-anos-ro-santiago.png "Costo total acumulado a 36 meses para ósmosis inversa residencial en Santiago (compra de equipo propio frente a suscripción mensual, CLP IVA incluido, dic. 2026). Elaboración propia a partir del estudio de mercado de ósmosis inversa en Santiago (dic. 2026).")
+![Gráfico de barras horizontales apiladas comparando el costo total a 3 años de equipos propios de ósmosis inversa con instalación y repuestos (entre 277.110 y 369.940 pesos chilenos) frente a compra con servicio técnico (519.900 pesos) y suscripciones mensuales de ósmosis inversa (entre 608.400 y 1.035.380 pesos).](media/blog/santiago-agua/grafico-costo-3-anos-ro-santiago.png "Costo total acumulado a 36 meses para ósmosis inversa residencial (compra de equipo propio frente a suscripción mensual, CLP IVA incluido). Elaboración propia a partir de la Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026).")
 
 ## Fuentes y referencias
 
@@ -122,4 +122,4 @@ Supuestos de recambio autogestionado para formato estándar de 10 pulgadas (3 a�
 - CDC Flint Water Crisis: [https://www.cdc.gov/nceh/casper/pdf-html/flint_water_crisis_pdf.html](https://www.cdc.gov/nceh/casper/pdf-html/flint_water_crisis_pdf.html)
 - Texpro Hogar (referencia equipo residencial de 5 etapas): [https://texprohogar.cl/products/osmosis-inversa-domiciliaria-medidor-de-tds-instalacion-solo-para-region-metropolitana](https://texprohogar.cl/products/osmosis-inversa-domiciliaria-medidor-de-tds-instalacion-solo-para-region-metropolitana)
 
-Si quieres descargar la revisión completa en PDF (28 páginas), deja tu correo aquí abajo y te daré acceso directo al archivo.
+Si queremos revisar la comparativa completa en PDF (28 páginas), podemos dejar un correo aquí abajo y descargar el archivo.

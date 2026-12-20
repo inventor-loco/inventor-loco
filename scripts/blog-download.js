@@ -28,17 +28,17 @@
     var emailValue = email.value.trim();
     email.setCustomValidity('');
     if (!emailValue) {
-      email.setCustomValidity('Escribe un correo electrónico.');
+      email.setCustomValidity('Falta un correo electrónico.');
     } else if (!email.validity.valid) {
-      email.setCustomValidity('Ese correo no tiene un formato válido.');
+      email.setCustomValidity('El correo no tiene un formato válido.');
     }
     consent.setCustomValidity(consent.checked
       ? ''
-      : 'Marca la casilla para aceptar comunicaciones comerciales.');
+      : 'Falta marcar la casilla de comunicaciones comerciales.');
     if (!form.reportValidity()) return;
 
     if (form.botcheck && form.botcheck.checked) {
-      status.textContent = 'No pude registrar tu correo. Revisa los datos e inténtalo de nuevo.';
+      status.textContent = 'No se pudo registrar el correo. Conviene revisar los datos e intentar de nuevo.';
       status.className = 'is-error';
       return;
     }
@@ -64,10 +64,10 @@
       link.focus();
       link.click();
     } catch (err) {
-      status.textContent = 'No pude registrar tu correo. Revisa la conexión e inténtalo de nuevo.';
+      status.textContent = 'No se pudo registrar el correo. Conviene revisar la conexión e intentar de nuevo.';
       status.className = 'is-error';
       btn.disabled = false;
-      btn.textContent = 'Recibir el PDF';
+      btn.textContent = 'Descargar estudio en PDF';
     }
   });
 

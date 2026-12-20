@@ -301,8 +301,8 @@ function downloadBlock(download, key) {
   <form id="download-form" class="form-grid" novalidate>
     <div>
       <div class="section-kicker">Descarga</div>
-      <h2>Descarga el estudio</h2>
-      <p class="section-sub">Deja tu correo para descargar el estudio completo de inmediato.</p>
+      <h2>Estudio en PDF</h2>
+      <p class="section-sub">Si queremos revisar la comparativa completa, podemos dejar un correo y descargar el estudio.</p>
     </div>
     <input type="hidden" name="access_key" value="${escapeHtml(key)}">
     <input type="hidden" name="subject" value="${escapeHtml(download.subject || '')}">
@@ -311,34 +311,34 @@ function downloadBlock(download, key) {
     <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
     <div class="frow-2">
       <label>
-        <span>Nombre, opcional</span>
-        <input type="text" name="name" id="name" autocomplete="name" maxlength="120" placeholder="Tu nombre" />
+        <span>Nombre</span>
+        <input type="text" name="name" id="name" autocomplete="name" maxlength="120" />
       </label>
       <label>
         <span>Correo electrónico</span>
-        <input type="email" name="email" id="email" autocomplete="email" inputmode="email" maxlength="254" placeholder="tu@correo.com" required />
+        <input type="email" name="email" id="email" autocomplete="email" inputmode="email" maxlength="254" placeholder="correo@ejemplo.com" required />
       </label>
     </div>
     <label class="consent">
       <input type="checkbox" name="consentimiento" id="consentimiento" value="Acepto recibir comunicaciones comerciales y novedades por correo electrónico." required aria-describedby="consent-note" />
       <span>Acepto recibir comunicaciones comerciales y novedades por correo electrónico.</span>
     </label>
-    <p id="consent-note" class="muted consent-note">Puedes darte de baja en cualquier momento respondiendo a cualquiera de mis correos.</p>
+    <p id="consent-note" class="muted consent-note">Podemos darnos de baja en cualquier momento respondiendo a cualquiera de estos correos.</p>
     <div class="row-actions">
-      <button type="submit" class="btn" id="submit-btn">Recibir el PDF</button>
+      <button type="submit" class="btn" id="submit-btn">Descargar estudio en PDF</button>
       <span id="form-status" role="status" aria-live="polite"></span>
     </div>
   </form>
   <div id="download-ready" class="download-ready" hidden>
-    <h2>Ya puedes descargar el PDF</h2>
-    <p>Si la descarga no empieza sola, pulsa el botón.</p>
+    <h2>El PDF está listo para descargar</h2>
+    <p>Si la descarga no empieza sola, podemos usar el botón.</p>
     <div class="row-actions">
-      <a class="btn" id="pdf-link" href="${escapeHtml(href)}" data-media-file="${escapeHtml(file)}" download="${escapeHtml(filename)}">Descargar el PDF</a>
+      <a class="btn" id="pdf-link" href="${escapeHtml(href)}" data-media-file="${escapeHtml(file)}" download="${escapeHtml(filename)}">Descargar estudio en PDF</a>
     </div>
-    <p>Si compras un sistema de ósmosis inversa, cuéntame el modelo, el precio que pagaste y cómo fue la instalación o la mantención. Puedes escribirme desde la <a href="/contact">página de contacto</a>.</p>
+    <p>Si compramos un sistema de ósmosis inversa, podemos compartir el modelo, el precio pagado y cómo fue la instalación o la mantención desde la <a href="/contact">página de contacto</a>.</p>
   </div>
   <noscript>
-    <p class="note">Para descargar el PDF necesitas tener JavaScript activado en el navegador.</p>
+    <p class="note">Para descargar el PDF hace falta JavaScript activado en el navegador.</p>
   </noscript>
 </div>`;
 }
