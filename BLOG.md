@@ -66,7 +66,7 @@ A Markdown image uses the same relative path. Add the caption in quotes after th
 ![Texto alternativo](media/blog/santiago-agua/foto.jpg "Pie de foto y fuente.")
 ```
 
-The build turns that line into a `<figure>` with a `<figcaption>`. A Markdown table written with `|` columns becomes a table inside a horizontally scrollable wrapper.
+The build turns that line into a `<figure>` with a `<figcaption>`. A Markdown table written with `|` columns becomes a table inside a horizontally scrollable wrapper. A line that starts with `> ` becomes a highlighted note.
 
 All of those paths are resolved in one place:
 

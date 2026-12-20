@@ -2,7 +2,7 @@
 title: Contaminación del agua potable en Santiago y sistemas de ósmosis inversa
 slug: contaminacion-agua-potable-santiago-osmosis-inversa
 date: 2026-12-19
-summary: El derrame de Los Bronces en noviembre de 2026, las mediciones de manganeso del 14 de diciembre y el caso de Flint muestran por qué conviene que verifiques y trates el agua que bebes.
+summary: El derrame de Los Bronces alcanzó la cuenca del Mapocho, el abastecimiento de Lo Barnechea, Vitacura y Las Condes, y el riego regional. El caso de Flint muestra por qué conviene que verifiques el agua que bebes.
 language: es
 download:
   file: revision-mercado-osmosis-inversa-santiago-dic2026.pdf
@@ -16,6 +16,16 @@ download:
 El 25 de noviembre de 2026, un rebalse de solución ácida con manganeso desde la faena Los Bronces, de Anglo American, alcanzó el estero San Francisco, afluente del río Mapocho.
 
 ![Cauce del río Mapocho en Santiago con el edificio Costanera Center al fondo.](media/blog/santiago-agua/santiago-los-bronces-mapocho.jpg "Río Mapocho en Santiago. Las descargas desde la faena Los Bronces hacia el estero San Francisco elevaron el manganeso en el cauce y obligaron a detener seis plantas de potabilización de Aguas Cordillera entre noviembre y diciembre de 2026. Fuente: Hans Scott / Agencia Uno, publicado en CIPER Chile (17 dic. 2026).")
+
+## Zona afectada por el derrame de Los Bronces
+
+La zona afectada no es solo el centro de Santiago. La faena Los Bronces está en Lo Barnechea. Las descargas llegaron al estero San Francisco y al río Mapocho.
+
+Las seis plantas detenidas de Aguas Cordillera abastecen habitualmente a sectores de Lo Barnechea, Vitacura y Las Condes. En esas tres comunas el suministro se mantuvo con agua del río Maipo y de fuentes subterráneas. El resto de la ciudad se abastece principalmente desde la cuenca del Maipo.
+
+El 19 de diciembre de 2026 el Gobierno decretó alerta sanitaria en la Región Metropolitana y ordenó cerrar las bocatomas de los 19 canales de riego de las secciones del Mapocho. El río también aporta agua de riego a la zona poniente. La Sociedad Nacional de Agricultura advirtió que cerca de 32 mil hectáreas dependen de ese riego. El cierre de las bocatomas no demuestra, por sí solo, que los cultivos hayan quedado contaminados. Sí muestra que la zona afectada incluye el riego agrícola, y no solo el agua de la llave en el sector oriente.
+
+![Mapa de la Región Metropolitana con Lo Barnechea, Vitacura y Las Condes destacadas, y un detalle de esas tres comunas.](media/blog/santiago-agua/mapa-zona-afectada-mapocho.png "Comunas cuyo abastecimiento habitual depende de las plantas de Aguas Cordillera detenidas durante el episodio del Mapocho. El riego afectado corresponde a las secciones del Mapocho, no solo a estas tres comunas. Límites comunales: caracena/chile-geojson. Hechos: CNN Chile (4 dic. 2026), La Tercera (19 dic. 2026) y Sociedad Nacional de Agricultura (19 dic. 2026).")
 
 ## Mediciones de manganeso y plantas de tratamiento detenidas
 
@@ -40,6 +50,10 @@ La Superintendencia de Servicios Sanitarios (SISS) declaró que el agua de la ll
 
 En 2014, la ciudad de Flint, en Michigan, cambió su fuente de agua sin un control de corrosión adecuado. El plomo se disolvió desde las cañerías de las viviendas. Durante un tiempo, las autoridades sostuvieron que el agua de la llave era segura. El caso produjo daños de salud graves y duraderos, incluido daño neurológico en niños, antes de que el problema fuera reconocido y corregido.
 
+La zona expuesta fue la ciudad de Flint, dentro del condado de Genesee. Los CDC estiman que unos 99.000 residentes de la ciudad quedaron expuestos al plomo entre el 25 de abril de 2014 y el 15 de octubre de 2015. Un análisis espacial de plomo en sangre infantil no encontró un aumento significativo fuera de la ciudad, en el resto del área estudiada del condado.
+
+![Mapa de Michigan con el condado de Genesee destacado, y detalle de la ciudad de Flint dentro de ese condado.](media/blog/santiago-agua/mapa-zona-afectada-flint.png "Zona expuesta: ciudad de Flint, condado de Genesee, Michigan. Unos 99.000 residentes de la ciudad quedaron expuestos al plomo entre abril de 2014 y octubre de 2015. Límites: U.S. Census Bureau, cartographic boundary files 2023. Exposición: CDC. El aumento de plomo en sangre infantil se concentró dentro de la ciudad: Hanna-Attisha y coautores, American Journal of Public Health, 2016.")
+
 ![Personal de la Agencia de Protección Ambiental de Estados Unidos (EPA) midiendo calidad del agua en un lavaplatos domiciliario en Flint, Michigan.](media/blog/santiago-agua/flint-water-crisis.jpg "Personal de la U.S. EPA realizando mediciones de calidad de agua en una vivienda de Flint, Michigan (12 abr. 2016). Fuente: U.S. Environmental Protection Agency (dominio público), vía Wikimedia Commons.")
 
 | Referencia / muestreo | Concentración de plomo (ppb) | Relación con nivel de acción EPA (15 ppb) | Observación técnica |
@@ -57,6 +71,8 @@ Fuentes: U.S. EPA (Lead and Copper Rule); Virginia Tech Flint Water Study (repor
 ## Verificación y tratamiento del agua en el punto de consumo
 
 Si confías en el agua potable municipal sin verificarla ni tratarla en el punto de uso, puedes quedar expuesto a metales pesados y a daños de salud de larga duración. La declaración oficial describe la red. Esa declaración no reemplaza una medición tuya ni una barrera en la llave donde bebes el agua.
+
+> Resolver el agua en tu casa es la acción que tienes en tus manos. Los productos que consumes en supermercados y restoranes todavía están expuestos.
 
 ## Ósmosis inversa residencial y metales pesados
 
@@ -95,6 +111,11 @@ Supuestos de recambio autogestionado para formato estándar de 10 pulgadas (3 a�
 - Virginia Tech Flint Water Study (31 ago. 2015), *Analysis of water samples from an additional 72 Flint homes are concerning*: [https://flintwaterstudy.org/2015/08/analysis-of-water-samples-from-an-additional-72-flint-homes-are-concerning-as-well/](https://flintwaterstudy.org/2015/08/analysis-of-water-samples-from-an-additional-72-flint-homes-are-concerning-as-well/)
 - Virginia Tech Flint Water Study (24 ago. 2015), *Hazardous Waste-levels of Lead found in a Flint household's water*: [https://flintwaterstudy.org/2015/08/hazardous-waste-levels-of-lead-found-in-a-flint-households-water/](https://flintwaterstudy.org/2015/08/hazardous-waste-levels-of-lead-found-in-a-flint-households-water/)
 - Wikimedia Commons / U.S. EPA (12 abr. 2016), *EPA water quality testing in Flint.jpg* (dominio público): [https://commons.wikimedia.org/wiki/File:EPA_water_quality_testing_in_Flint.jpg](https://commons.wikimedia.org/wiki/File:EPA_water_quality_testing_in_Flint.jpg)
+- CNN Chile (4 dic. 2026), comunas abastecidas por las plantas detenidas: [https://www.cnnchile.com/pais/contaminacion-rio-mapocho-los-bronces-comunas-afectadas-agua-potable/](https://www.cnnchile.com/pais/contaminacion-rio-mapocho-los-bronces-comunas-afectadas-agua-potable/)
+- La Tercera (19 dic. 2026), cierre de 19 bocatomas de riego: [https://www.latercera.com/nacional/noticia/nuevo-derrame-de-anglo-american-autoridades-descartan-danos-en-agua-potable-y-cierran-19-bocatomas-de-riego/](https://www.latercera.com/nacional/noticia/nuevo-derrame-de-anglo-american-autoridades-descartan-danos-en-agua-potable-y-cierran-19-bocatomas-de-riego/)
+- Sociedad Nacional de Agricultura (19 dic. 2026), hectáreas que dependen del riego del Mapocho: [https://www.radioagricultura.cl/noticias/nacional/sna-advierte-impacto-contaminacion-mapocho-32-mil-hectareas_20261219/](https://www.radioagricultura.cl/noticias/nacional/sna-advierte-impacto-contaminacion-mapocho-32-mil-hectareas_20261219/)
+- CDC, exposición al plomo en la ciudad de Flint: [https://www.cdc.gov/orr/responses/flint-michigan-water-contamination.html](https://www.cdc.gov/orr/responses/flint-michigan-water-contamination.html)
+- Hanna-Attisha y coautores (2016), análisis espacial del plomo en sangre infantil en Flint: [https://pmc.ncbi.nlm.nih.gov/articles/PMC4985856/](https://pmc.ncbi.nlm.nih.gov/articles/PMC4985856/)
 - Texpro Hogar (referencia equipo residencial de 5 etapas): [https://texprohogar.cl/products/osmosis-inversa-domiciliaria-medidor-de-tds-instalacion-solo-para-region-metropolitana](https://texprohogar.cl/products/osmosis-inversa-domiciliaria-medidor-de-tds-instalacion-solo-para-region-metropolitana)
 
 Si quieres descargar la revisión completa en PDF (28 páginas), deja tu correo aquí abajo y te daré acceso directo al archivo.

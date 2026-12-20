@@ -149,6 +149,12 @@ function renderMarkdown(markdown) {
       flushAll();
       continue;
     }
+    const highlight = line.match(/^>\s+(.+)$/);
+    if (highlight) {
+      flushAll();
+      out.push(`<aside class="post-highlight">${inline(highlight[1])}</aside>`);
+      continue;
+    }
     const heading = line.match(/^(#{2,3})\s+(.+)$/);
     if (heading) {
       flushAll();
