@@ -295,8 +295,8 @@ function downloadBlock(download, key) {
   <form id="download-form" class="form-grid" novalidate>
     <div>
       <div class="section-kicker">Descarga</div>
-      <h2>Recibir el PDF</h2>
-      <p class="section-sub">El enlace aparece en esta página al enviar el formulario.</p>
+      <h2>Descarga el estudio</h2>
+      <p class="section-sub">Deja tu correo para descargar el estudio completo de inmediato.</p>
     </div>
     <input type="hidden" name="access_key" value="${escapeHtml(key)}">
     <input type="hidden" name="subject" value="${escapeHtml(download.subject || '')}">
@@ -317,22 +317,22 @@ function downloadBlock(download, key) {
       <input type="checkbox" name="consentimiento" id="consentimiento" value="Acepto recibir comunicaciones comerciales y novedades por correo electrónico." required aria-describedby="consent-note" />
       <span>Acepto recibir comunicaciones comerciales y novedades por correo electrónico.</span>
     </label>
-    <p id="consent-note" class="muted consent-note">La baja se pide respondiendo a cualquier mensaje.</p>
+    <p id="consent-note" class="muted consent-note">Puedes darte de baja en cualquier momento respondiendo a cualquiera de mis correos.</p>
     <div class="row-actions">
       <button type="submit" class="btn" id="submit-btn">Recibir el PDF</button>
       <span id="form-status" role="status" aria-live="polite"></span>
     </div>
   </form>
   <div id="download-ready" class="download-ready" hidden>
-    <h2>Registro listo</h2>
-    <p>Si la descarga no empieza sola, usa el botón.</p>
+    <h2>Ya puedes descargar el PDF</h2>
+    <p>Si la descarga no empieza sola, pulsa el botón.</p>
     <div class="row-actions">
       <a class="btn" id="pdf-link" href="${escapeHtml(href)}" data-media-file="${escapeHtml(file)}" download="${escapeHtml(filename)}">Descargar el PDF</a>
     </div>
-    <p>Si compras un sistema de ósmosis inversa, comparte el modelo, el precio pagado y cómo fue la instalación o la mantención. Puedes escribir por la <a href="/contact">página de contacto</a>.</p>
+    <p>Si compras un sistema de ósmosis inversa, cuéntame el modelo, el precio que pagaste y cómo fue la instalación o la mantención. Puedes escribirme desde la <a href="/contact">página de contacto</a>.</p>
   </div>
   <noscript>
-    <p class="note">Esta página necesita JavaScript para registrar el correo y mostrar el PDF.</p>
+    <p class="note">Para descargar el PDF necesitas tener JavaScript activado en el navegador.</p>
   </noscript>
 </div>`;
 }

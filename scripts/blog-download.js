@@ -38,7 +38,7 @@
     if (!form.reportValidity()) return;
 
     if (form.botcheck && form.botcheck.checked) {
-      status.textContent = 'No se pudo registrar el correo. Revisa los datos e inténtalo de nuevo.';
+      status.textContent = 'No pude registrar tu correo. Revisa los datos e inténtalo de nuevo.';
       status.className = 'is-error';
       return;
     }
@@ -64,7 +64,7 @@
       link.focus();
       link.click();
     } catch (err) {
-      status.textContent = 'No se pudo registrar el correo. Revisa la conexión e inténtalo de nuevo.';
+      status.textContent = 'No pude registrar tu correo. Revisa la conexión e inténtalo de nuevo.';
       status.className = 'is-error';
       btn.disabled = false;
       btn.textContent = 'Recibir el PDF';

@@ -2,7 +2,7 @@
 title: Contaminación del agua potable en Santiago y sistemas de ósmosis inversa
 slug: contaminacion-agua-potable-santiago-osmosis-inversa
 date: 2026-12-19
-summary: El derrame de Los Bronces en noviembre de 2026, las mediciones de manganeso del 14 de diciembre y el caso de Flint muestran por qué un hogar necesita verificar y tratar el agua en el punto de consumo.
+summary: El derrame de Los Bronces en noviembre de 2026, las mediciones de manganeso del 14 de diciembre y el caso de Flint muestran por qué conviene que verifiques y trates el agua que bebes.
 language: es
 download:
   file: revision-mercado-osmosis-inversa-santiago-dic2026.pdf
@@ -56,17 +56,17 @@ Fuentes: U.S. EPA (Lead and Copper Rule); Virginia Tech Flint Water Study (repor
 
 ## Verificación y tratamiento del agua en el punto de consumo
 
-Confiar en el agua potable municipal sin verificación ni tratamiento en el punto de uso puede exponer a un hogar a metales pesados y a daños de salud de larga duración. La declaración oficial describe la red. No reemplaza una medición ni una barrera en la llave donde se bebe el agua.
+Si confías en el agua potable municipal sin verificarla ni tratarla en el punto de uso, puedes quedar expuesto a metales pesados y a daños de salud de larga duración. La declaración oficial describe la red. Esa declaración no reemplaza una medición tuya ni una barrera en la llave donde bebes el agua.
 
 ## Ósmosis inversa residencial y metales pesados
 
-La ósmosis inversa residencial es una tecnología de membrana probada para reducir metales pesados disueltos, entre ellos manganeso y plomo, y otros contaminantes disueltos en el punto de consumo. El resultado depende del equipo, de la instalación y de la mantención. No sustituye la información de la sanitaria ni de la SISS. Agrega una barrera en el punto donde el agua se consume.
+La ósmosis inversa residencial es una tecnología de membrana probada para reducir metales pesados disueltos, entre ellos manganeso y plomo, y otros contaminantes disueltos en el punto de consumo. El resultado depende del equipo, de la instalación y de la mantención. No sustituye la información de la sanitaria ni de la SISS. Te agrega una barrera en el punto donde bebes el agua.
 
 ![Sistema residencial de ósmosis inversa de cinco etapas con tres carcasas estándar de 10 pulgadas, membrana, estanque hidroneumático y llave dedicada.](media/blog/santiago-agua/sistema-osmosis-inversa-residencial.jpg "Equipo residencial de ósmosis inversa de 5 etapas con carcasas estándar de 10 pulgadas, estanque hidroneumático y llave dedicada para agua purificada. Fuente: Texpro Hogar (texprohogar.cl).")
 
 ## Revisión del mercado de ósmosis inversa residencial en Santiago
 
-La revisión de diciembre de 2026 compara equipos, repuestos, instalación, mantención, suscripciones y el costo total a tres años. El PDF tiene 28 páginas.
+En la revisión de diciembre de 2026 comparo equipos, repuestos, instalación, mantención, suscripciones y el costo total a tres años. El PDF tiene 28 páginas.
 
 | Alternativa (horizonte 36 meses) | Modalidad | Equipo + instalación (CLP) | Repuestos o cuotas 3 años (CLP) | Costo total 3 años (CLP) | Equivalente mensual (CLP) |
 |---|---|---:|---:|---:|---:|
@@ -84,8 +84,6 @@ Supuestos de recambio autogestionado para formato estándar de 10 pulgadas (3 a�
 
 ![Gráfico de barras horizontales apiladas comparando el costo total a 3 años en Santiago de equipos propios de ósmosis inversa con instalación y repuestos (entre 277.110 y 369.940 pesos chilenos) frente a compra con servicio técnico (519.900 pesos) y suscripciones mensuales de ósmosis inversa (entre 608.400 y 1.035.380 pesos).](media/blog/santiago-agua/grafico-costo-3-anos-ro-santiago.png "Costo total acumulado a 36 meses para ósmosis inversa residencial en Santiago (compra de equipo propio frente a suscripción mensual, CLP IVA incluido, dic. 2026). Elaboración propia a partir del estudio de mercado de ósmosis inversa en Santiago (dic. 2026).")
 
-El formulario siguiente registra el correo y, si el envío resulta, muestra el enlace de descarga.
-
 ## Fuentes y referencias
 
 - Norma Chilena NCh 409/1 (límite de manganeso 0,10 mg/L): [https://www7.uc.cl/sw_educ/hidrologia/Capitulo_1/modulo1/nch409.html](https://www7.uc.cl/sw_educ/hidrologia/Capitulo_1/modulo1/nch409.html)
@@ -98,3 +96,5 @@ El formulario siguiente registra el correo y, si el envío resulta, muestra el e
 - Virginia Tech Flint Water Study (24 ago. 2015), *Hazardous Waste-levels of Lead found in a Flint household's water*: [https://flintwaterstudy.org/2015/08/hazardous-waste-levels-of-lead-found-in-a-flint-households-water/](https://flintwaterstudy.org/2015/08/hazardous-waste-levels-of-lead-found-in-a-flint-households-water/)
 - Wikimedia Commons / U.S. EPA (12 abr. 2016), *EPA water quality testing in Flint.jpg* (dominio público): [https://commons.wikimedia.org/wiki/File:EPA_water_quality_testing_in_Flint.jpg](https://commons.wikimedia.org/wiki/File:EPA_water_quality_testing_in_Flint.jpg)
 - Texpro Hogar (referencia equipo residencial de 5 etapas): [https://texprohogar.cl/products/osmosis-inversa-domiciliaria-medidor-de-tds-instalacion-solo-para-region-metropolitana](https://texprohogar.cl/products/osmosis-inversa-domiciliaria-medidor-de-tds-instalacion-solo-para-region-metropolitana)
+
+Si quieres descargar la revisión completa en PDF (28 páginas), deja tu correo aquí abajo y te daré acceso directo al archivo.
