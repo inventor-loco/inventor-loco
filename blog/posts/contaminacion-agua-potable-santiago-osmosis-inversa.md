@@ -2,7 +2,7 @@
 title: Derrame Mina Los Bronces 2026. Medidas para el agua de consumo domiciliar.
 slug: contaminacion-agua-potable-santiago-osmosis-inversa
 date: 2026-12-19
-summary: El derrame de Los Bronces alcanzó la cuenca del río Mapocho, subcuenca del río Maipo, en la Región Metropolitana. En la provincia de Santiago, las plantas detenidas de Aguas Cordillera abastecen Lo Barnechea, Vitacura y Las Condes. El cierre de 19 canales de riego del río Mapocho en la Región Metropolitana alcanza zonas agrícolas y aguas abajo. Casos anteriores, como el de Flint, Michigan (EE.UU.), y episodios recientes en América Latina muestran por qué conviene verificar el agua que consumimos.
+summary: En esta nota revisamos el caso del derrame de la Mina Los Bronces en la Región Metropolitana de Chile, cómo ha afectado a la cuenca del río Mapocho y cómo podemos tomar medidas para obtener agua purificada en casa usando sistemas de ósmosis inversa.
 language: es
 cover: media/blog/santiago-agua/efe-rio-mapocho-emergencia-1.jpg
 coverAlt: Tramo del río Mapocho con coloración verdosa lechosa tras el episodio de contaminación en diciembre de 2026.

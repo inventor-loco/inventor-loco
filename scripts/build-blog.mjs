@@ -389,15 +389,13 @@ function writeIndex(posts) {
 
   const html = pageShell({
     lang: 'es',
-    title: 'Vicente Matus, PhD | Blog',
-    description: 'Notas técnicas y revisiones.',
+    title: 'Blog oficial de Vicente Matus',
+    description: 'Blog oficial de Vicente Matus',
     canonical: `${siteUrl}/blog`,
     body: `<main>
   <div class="wrap">
     <section class="shell hero compact">
-      <div class="eyebrow">Blog</div>
-      <h1>Notas técnicas</h1>
-      <p class="lead">Textos breves sobre agua, ingeniería aplicada y mediciones.</p>
+      <h1>Blog oficial de Vicente Matus</h1>
     </section>
     <section class="shell section">
       <div class="blog-list">
