@@ -113,7 +113,7 @@ La ósmosis inversa residencial es una tecnología de membrana probada para redu
 
 ## Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026)
 
-La revisión de diciembre de 2026 compara equipos, repuestos, instalación, mantención, suscripciones y el costo total a tres años. El PDF tiene 28 páginas.
+La revisión de diciembre de 2026 compara equipos, repuestos, instalación, mantención, suscripciones y el costo total a tres años. El PDF tiene 17 páginas.
 
 | Alternativa (horizonte 36 meses) | Modalidad | Equipo + instalación (CLP) | Repuestos o cuotas 3 años (CLP) | Costo total 3 años (CLP) | Equivalente mensual (CLP) |
 |---|---|---:|---:|---:|---:|
