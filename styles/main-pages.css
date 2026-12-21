@@ -12,8 +12,8 @@
   --accent: #1a56db;
   --accent-soft: #e8f0fe;
   --shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
-  --mono: 'IBM Plex Mono', monospace;
-  --sans: 'IBM Plex Sans', sans-serif;
+  --mono: Arial, sans-serif;
+  --sans: Arial, sans-serif;
   --maxw: 1100px;
 
   /* Colour palette */

@@ -801,7 +801,6 @@
       var html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/>' +
         '<base href="' + baseUrl + '"/>' +
         '<title>' + escHtml(course.title) + ' — Vicente Matus, PhD</title>' +
-        '<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"/>' +
         '<style>' + pdfStyles() + '</style></head><body>';
 
       /* cover */
@@ -858,19 +857,19 @@
   }
 
   function pdfStyles() {
-    return 'body{font-family:"IBM Plex Sans",sans-serif;font-weight:300;color:#0d0d0d;' +
+    return 'body{font-family:Arial,sans-serif;font-weight:300;color:#0d0d0d;' +
       'max-width:800px;margin:0 auto;padding:2rem;line-height:1.6}' +
       '.pdf-cover{text-align:center;padding:4rem 0 3rem;border-bottom:2px solid #0d0d0d;margin-bottom:2rem;page-break-after:always}' +
       '.pdf-cover h1{font-size:2.2rem;font-weight:600;margin:.5rem 0;letter-spacing:-.02em}' +
-      '.pdf-badge{font-family:"IBM Plex Mono",monospace;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:#666}' +
+      '.pdf-badge{font-family:Arial,sans-serif;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:#666}' +
       '.pdf-meta{font-size:.9rem;color:#666;margin:.5rem 0}' +
       '.pdf-author{font-size:.95rem;color:#333;margin-top:2rem}' +
       '.pdf-toc{margin-bottom:2rem;page-break-after:always}' +
       '.pdf-toc h2{font-size:1.4rem;margin-bottom:1rem}' +
-      '.pdf-toc h3{font-size:.85rem;font-family:"IBM Plex Mono",monospace;color:#666;text-transform:uppercase;letter-spacing:.06em;margin:1.2rem 0 .4rem}' +
+      '.pdf-toc h3{font-size:.85rem;font-family:Arial,sans-serif;color:#666;text-transform:uppercase;letter-spacing:.06em;margin:1.2rem 0 .4rem}' +
       '.pdf-toc ol{padding-left:1.5rem;margin:0}.pdf-toc li{font-size:.9rem;margin-bottom:.2rem}' +
       '.pdf-lesson{margin-bottom:2rem;page-break-before:auto}' +
-      '.pdf-lesson-kicker{font-family:"IBM Plex Mono",monospace;font-size:.65rem;text-transform:uppercase;letter-spacing:.1em;color:#888;margin-bottom:.3rem}' +
+      '.pdf-lesson-kicker{font-family:Arial,sans-serif;font-size:.65rem;text-transform:uppercase;letter-spacing:.1em;color:#888;margin-bottom:.3rem}' +
       '.pdf-lesson h2{font-size:1.3rem;font-weight:600;margin-bottom:.3rem}' +
       '.pdf-subtitle{font-size:.9rem;color:#666;border-bottom:1px solid #e0e0e0;padding-bottom:1rem;margin-bottom:1rem}' +
       '.pdf-content h1,.pdf-content h2,.pdf-content h3{margin:1em 0 .4em;font-weight:600}' +
@@ -878,7 +877,7 @@
       '.pdf-content p{margin:.5em 0}.pdf-content ul,.pdf-content ol{padding-left:1.4em;margin:.5em 0}' +
       '.pdf-content li{margin-bottom:.2em}' +
       '.pdf-content img{max-width:100%;height:auto;margin:.8em 0}' +
-      '.pdf-content code{font-family:"IBM Plex Mono",monospace;font-size:.85em;background:#f2f2f2;padding:.1em .3em;border-radius:2px}' +
+      '.pdf-content code{font-family:Arial,sans-serif;font-size:.85em;background:#f2f2f2;padding:.1em .3em;border-radius:2px}' +
       '.pdf-content pre{background:#f5f5f5;padding:.8rem 1rem;border-radius:4px;overflow-x:auto;font-size:.82rem;margin:.6em 0}' +
       '.pdf-content pre code{background:none;padding:0}' +
       '.pdf-content blockquote{border-left:3px solid #ccc;margin:.6em 0;padding:.3em .8em;color:#4a4a4a}' +
