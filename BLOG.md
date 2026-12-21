@@ -32,6 +32,7 @@ Required fields: `title`, `slug`, `date`, `summary`, `language`.
 Optional fields:
 
 - `cover`: image path, resolved through `mediaBaseUrl`.
+- `coverAlt`: alternative text for the cover image.
 - `download`: adds the Web3Forms email form used on the contact page. `file` is resolved through `mediaBaseUrl`. The form keeps the same access key and `botcheck` field as `contact.html`.
 
 3. Build:

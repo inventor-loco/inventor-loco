@@ -4,6 +4,8 @@ slug: contaminacion-agua-potable-santiago-osmosis-inversa
 date: 2026-12-19
 summary: El derrame de Los Bronces alcanzó la cuenca del río Mapocho, subcuenca del río Maipo, en la Región Metropolitana. En la provincia de Santiago, las plantas detenidas de Aguas Cordillera abastecen Lo Barnechea, Vitacura y Las Condes. El cierre de 19 canales de riego del río Mapocho en la Región Metropolitana alcanza zonas agrícolas y aguas abajo. El caso de Flint muestra por qué conviene verificar el agua que consumimos.
 language: es
+cover: media/blog/santiago-agua/efe-rio-mapocho-emergencia-1.jpg
+coverAlt: Tramo del río Mapocho con coloración verdosa lechosa tras el episodio de contaminación en diciembre de 2026.
 download:
   file: revision-mercado-osmosis-inversa-santiago-dic2026.pdf
   subject: Estudio Mercado RO Santiago - Descarga PDF
@@ -15,7 +17,7 @@ download:
 
 El 25 de noviembre de 2026, un rebalse de solución ácida con manganeso desde la faena Los Bronces, de Anglo American, alcanzó el estero San Francisco, afluente del río Mapocho.
 
-![Cauce urbano del río Mapocho en la Región Metropolitana, con el edificio Costanera Center al fondo.](media/blog/santiago-agua/santiago-los-bronces-mapocho.jpg "Río Mapocho en la Región Metropolitana. Las descargas desde la faena Los Bronces hacia el estero San Francisco elevaron el manganeso en el cauce y obligaron a detener seis plantas de potabilización de Aguas Cordillera entre noviembre y diciembre de 2026. Fuente: Hans Scott / Agencia Uno, publicado en CIPER Chile (17 dic. 2026).")
+![Tramo del río Mapocho con coloración verdosa lechosa tras el episodio de contaminación en diciembre de 2026.](media/blog/santiago-agua/efe-rio-mapocho-emergencia-1.jpg "Tramo del río Mapocho con coloración verdosa en la cuenca alta y media durante la emergencia de diciembre de 2026. Fuente: [Agencia EFE](https://efe.com/medio-ambiente/2026-12-21/chile-emergencia-contaminacion-rio-mapocho/), España, Javier Torres.")
 
 ## Zona afectada: cuenca del río Mapocho y Región Metropolitana
 
@@ -24,6 +26,8 @@ La zona afectada es la cuenca del río Mapocho, subcuenca del río Maipo, en la 
 Las seis plantas detenidas de Aguas Cordillera abastecen habitualmente a sectores de Lo Barnechea, Vitacura y Las Condes, en la provincia de Santiago. En esas tres comunas el suministro se mantuvo con agua del río Maipo y de fuentes subterráneas. El resto de la Región Metropolitana se abastece principalmente desde la cuenca del Maipo.
 
 El 19 de diciembre de 2026 el Gobierno decretó alerta sanitaria en la Región Metropolitana y ordenó cerrar las bocatomas de los 19 canales de riego del río Mapocho en la Región Metropolitana. Esos canales conectan el cauce con zonas agrícolas y con áreas aguas abajo. La Sociedad Nacional de Agricultura advirtió que cerca de 32 mil hectáreas dependen de ese riego. El cierre de las bocatomas no demuestra, por sí solo, que los cultivos hayan quedado contaminados. Sí muestra que la zona afectada incluye el riego agrícola y las áreas aguas abajo, además del agua de la llave en la provincia de Santiago.
+
+![Cauce contaminado del río Mapocho pasando junto a un corral de ganado en la Región Metropolitana.](media/blog/santiago-agua/efe-rio-mapocho-emergencia-2.jpg "Aguas alteradas del río Mapocho junto a un sector ganadero de la cuenca, en el contexto del cierre preventivo de 19 canales de riego. Fuente: Agencia EFE, España, Javier Torres.")
 
 ![Mapa satelital de la cuenca alta y media del río Mapocho en la Región Metropolitana, desde la faena minera Los Bronces hasta el curso medio, mostrando el estero San Francisco, la confluencia en La Ermita y Corral Quemado, la planta San Antonio de Aguas Cordillera y los límites comunales de Lo Barnechea, Vitacura y Las Condes.](media/blog/santiago-agua/mapa-cuenca-mapocho-satelital.png "Mapa satelital de la cuenca alta y media del río Mapocho en la Región Metropolitana: recorrido desde la faena minera Los Bronces (Anglo American) por el estero o río San Francisco hasta la confluencia en La Ermita y Corral Quemado, la planta San Antonio de Aguas Cordillera y las comunas de Lo Barnechea, Vitacura y Las Condes, en la provincia de Santiago, junto a los 19 canales de riego del río Mapocho en la Región Metropolitana cerrados el 19 de diciembre de 2026. Fuentes: imágenes satelitales de Esri, Maxar y Earthstar Geographics; hidrografía y límites comunales de OpenStreetMap; datos de contingencia de SMA, Aguas Andinas y SENAPRED (nov.-dic. 2026).")
 
@@ -41,6 +45,8 @@ El 14 de diciembre de 2026, Aguas Andinas midió concentraciones de manganeso de
 Las mediciones de 7,012 y 8,28 mg/L corresponden a agua cruda en cauce o captación, no a agua potable distribuida. El 19 de diciembre de 2026 SENAPRED informó una nueva descarga (~340 L/s) desde Los Bronces y el Segundo Tribunal Ambiental autorizó la paralización temporal de la faena por 10 días. Fuentes: Norma Chilena NCh 409/1; TVN.cl (15 dic. 2026); REDIMIN / SMA (18 dic. 2026); Ex-Ante (19 dic. 2026).
 
 ![Gráfico de barras horizontales comparando el límite de manganeso en agua potable NCh 409/1 (0,10 mg/L), el umbral operativo de las plantas de Aguas Cordillera (0,60 mg/L), la medición de la SMA en el estero San Francisco (7,01 mg/L) y el peak de captación de Aguas Andinas del 14 de diciembre de 2026 (8,28 mg/L).](media/blog/santiago-agua/grafico-manganeso-santiago-nch409.png "Concentración de manganeso en agua cruda durante el episodio Los Bronces (dic. 2026) frente al límite chileno de agua potable (NCh 409/1: 0,10 mg/L). Elaboración propia con datos de NCh 409/1, TVN.cl / Aguas Andinas y REDIMIN / SMA.")
+
+![Fotografía aérea del río Mapocho con sus aguas teñidas por la contaminación en la Región Metropolitana, el 19 de diciembre de 2026.](media/blog/santiago-agua/efe-rio-mapocho-emergencia-4.jpg "Vista aérea del río Mapocho con sus aguas alteradas durante la emergencia de diciembre de 2026 en la Región Metropolitana. Fuente: Agencia EFE, España, Javier Torres.")
 
 ## Declaración de la SISS sobre el agua de la llave
 
@@ -104,7 +110,8 @@ Supuestos de recambio autogestionado para formato estándar de 10 pulgadas (3 a�
 
 - Norma Chilena NCh 409/1 (límite de manganeso 0,10 mg/L): [https://www7.uc.cl/sw_educ/hidrologia/Capitulo_1/modulo1/nch409.html](https://www7.uc.cl/sw_educ/hidrologia/Capitulo_1/modulo1/nch409.html)
 - TVN.cl (15 dic. 2026), *Manganeso en el Mapocho: ¿de dónde viene el agua que hoy sale de la llave?*: [https://www.tvn.cl/noticias/manganeso-en-el-mapocho-de-donde-viene-el-agua-que-hoy-sale-de-la-llave](https://www.tvn.cl/noticias/manganeso-en-el-mapocho-de-donde-viene-el-agua-que-hoy-sale-de-la-llave)
-- CIPER Chile (17 dic. 2026), *Los Bronces: lo que la RCA permitía y lo que realmente ocurrió* (foto Hans Scott / Agencia Uno): [https://www.ciperchile.cl/2026/12/17/los-bronces-lo-que-la-rca-permitia-y-lo-que-realmente-ocurrio/](https://www.ciperchile.cl/2026/12/17/los-bronces-lo-que-la-rca-permitia-y-lo-que-realmente-ocurrio/)
+- CIPER Chile (17 dic. 2026), *Los Bronces: lo que la RCA permitía y lo que realmente ocurrió*: [https://www.ciperchile.cl/2026/12/17/los-bronces-lo-que-la-rca-permitia-y-lo-que-realmente-ocurrio/](https://www.ciperchile.cl/2026/12/17/los-bronces-lo-que-la-rca-permitia-y-lo-que-realmente-ocurrio/)
+- Agencia EFE (Javier Torres, 21 dic. 2026), *Chile busca contener la emergencia por la contaminación en un río*: [https://efe.com/medio-ambiente/2026-12-21/chile-emergencia-contaminacion-rio-mapocho/](https://efe.com/medio-ambiente/2026-12-21/chile-emergencia-contaminacion-rio-mapocho/)
 - REDIMIN (18 dic. 2026), *Derrame de Los Bronces elevó el manganeso del Mapocho a casi 12 veces el límite operativo de las plantas de agua potable*: [https://www.redimin.cl/derrame-de-los-bronces-elevo-el-manganeso-del-mapocho-a-casi-12-veces-el-limite-operativo-de-las-plantas-de-agua-potable](https://www.redimin.cl/derrame-de-los-bronces-elevo-el-manganeso-del-mapocho-a-casi-12-veces-el-limite-operativo-de-las-plantas-de-agua-potable)
 - Ex-Ante (19 dic. 2026), *Superintendencia pide paralizar Anglo American Los Bronces*: [https://www.ex-ante.cl/nacional/piden-paralizar-anglo-american-los-bronces/](https://www.ex-ante.cl/nacional/piden-paralizar-anglo-american-los-bronces/)
 - Virginia Tech Flint Water Study (8 sep. 2015), *Our sampling of 252 homes demonstrates a high lead in water risk*: [https://flintwaterstudy.org/2015/09/our-sampling-of-252-homes-demonstrates-a-high-lead-in-water-risk-flint-should-be-failing-to-meet-the-epa-lead-and-copper-rule/](https://flintwaterstudy.org/2015/09/our-sampling-of-252-homes-demonstrates-a-high-lead-in-water-risk-flint-should-be-failing-to-meet-the-epa-lead-and-copper-rule/)

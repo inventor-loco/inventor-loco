@@ -404,7 +404,7 @@ function writeIndex(posts) {
 
 function writePost(post, key) {
   const cover = post.data.cover
-    ? `<img class="post-cover" src="${escapeHtml(resolveMediaUrl(post.data.cover))}" alt="">`
+    ? `<img class="post-cover" src="${escapeHtml(resolveMediaUrl(post.data.cover))}" alt="${escapeHtml(post.data.coverAlt || post.data.title || '')}">`
     : '';
   const download = post.data.download && post.data.download.file
     ? downloadBlock(post.data.download, key)
