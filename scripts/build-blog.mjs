@@ -293,16 +293,24 @@ ${footer()}
 `;
 }
 
-function downloadBlock(download, key) {
+function pdfIcon() {
+  return `<svg class="pdf-icon" viewBox="0 0 32 40" aria-hidden="true" focusable="false"><path fill="#dc2626" d="M4 0h16l8 8v32H4V0z"/><path fill="#b91c1c" d="M20 0v8h8z"/><rect x="7" y="22" width="18" height="10" rx="1.5" fill="#fff"/><text x="16" y="29.4" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="7.2" font-weight="700" fill="#dc2626">PDF</text></svg>`;
+}
+
+function downloadBlock(download, key, slot) {
   const file = download.file;
   const filename = file.split('/').pop();
   const href = resolveMediaUrl(file);
-  return `<div class="card download-card" id="download-card">
-  <form id="download-form" class="form-grid" novalidate>
-    <div>
-      <div class="section-kicker">Descarga</div>
-      <h2>Estudio en PDF</h2>
-      <p class="section-sub">Si queremos revisar la comparativa completa, podemos dejar un correo y descargar el estudio.</p>
+  const topClass = slot === 'top' ? ' download-card-top' : '';
+  return `<div class="card download-card${topClass}" data-ro-download-card="${escapeHtml(slot)}">
+  <form class="form-grid download-form" data-ro-download-form="${escapeHtml(slot)}" novalidate>
+    <div class="pdf-cta">
+      ${pdfIcon()}
+      <div>
+        <div class="section-kicker">PDF</div>
+        <h2>Estudio en PDF</h2>
+        <p class="section-sub">Si quieres obtener la comparativa de precios de filtros de RO e instaladores ingresa tu email.</p>
+      </div>
     </div>
     <input type="hidden" name="access_key" value="${escapeHtml(key)}">
     <input type="hidden" name="subject" value="${escapeHtml(download.subject || '')}">
@@ -312,28 +320,28 @@ function downloadBlock(download, key) {
     <div class="frow-2">
       <label>
         <span>Nombre</span>
-        <input type="text" name="name" id="name" autocomplete="name" maxlength="120" />
+        <input type="text" name="name" id="name-${escapeHtml(slot)}" autocomplete="name" maxlength="120" />
       </label>
       <label>
         <span>Correo electrónico</span>
-        <input type="email" name="email" id="email" autocomplete="email" inputmode="email" maxlength="254" placeholder="correo@ejemplo.com" required />
+        <input type="email" name="email" id="email-${escapeHtml(slot)}" autocomplete="email" inputmode="email" maxlength="254" placeholder="correo@ejemplo.com" required />
       </label>
     </div>
     <label class="consent">
-      <input type="checkbox" name="consentimiento" id="consentimiento" value="Acepto recibir comunicaciones comerciales y novedades por correo electrónico." required aria-describedby="consent-note" />
+      <input type="checkbox" name="consentimiento" id="consentimiento-${escapeHtml(slot)}" value="Acepto recibir comunicaciones comerciales y novedades por correo electrónico." required aria-describedby="consent-note-${escapeHtml(slot)}" />
       <span>Acepto recibir comunicaciones comerciales y novedades por correo electrónico.</span>
     </label>
-    <p id="consent-note" class="muted consent-note">Podemos darnos de baja en cualquier momento respondiendo a cualquiera de estos correos.</p>
+    <p id="consent-note-${escapeHtml(slot)}" class="muted consent-note">Podemos darnos de baja en cualquier momento respondiendo a cualquiera de estos correos.</p>
     <div class="row-actions">
-      <button type="submit" class="btn" id="submit-btn">Descargar estudio en PDF</button>
-      <span id="form-status" role="status" aria-live="polite"></span>
+      <button type="submit" class="btn submit-btn">${pdfIcon()}<span>Descargar estudio en PDF</span></button>
+      <span class="form-status" role="status" aria-live="polite"></span>
     </div>
   </form>
-  <div id="download-ready" class="download-ready" hidden>
+  <div class="download-ready" hidden>
     <h2>El PDF está listo para descargar</h2>
     <p>Si la descarga no empieza sola, podemos usar el botón.</p>
     <div class="row-actions">
-      <a class="btn" id="pdf-link" href="${escapeHtml(href)}" data-media-file="${escapeHtml(file)}" download="${escapeHtml(filename)}">Descargar estudio en PDF</a>
+      <a class="btn pdf-link" href="${escapeHtml(href)}" data-media-file="${escapeHtml(file)}" download="${escapeHtml(filename)}">${pdfIcon()}<span>Descargar estudio en PDF</span></a>
     </div>
     <p>Si compramos un sistema de ósmosis inversa, podemos compartir el modelo, el precio pagado y cómo fue la instalación o la mantención desde la <a href="/contact">página de contacto</a>.</p>
   </div>
@@ -406,8 +414,11 @@ function writePost(post, key) {
   const cover = post.data.cover
     ? `<img class="post-cover" src="${escapeHtml(resolveMediaUrl(post.data.cover))}" alt="${escapeHtml(post.data.coverAlt || post.data.title || '')}">`
     : '';
-  const download = post.data.download && post.data.download.file
-    ? downloadBlock(post.data.download, key)
+  const downloadTop = post.data.download && post.data.download.file
+    ? downloadBlock(post.data.download, key, 'top')
+    : '';
+  const downloadBottom = post.data.download && post.data.download.file
+    ? downloadBlock(post.data.download, key, 'bottom')
     : '';
   const canonical = `${siteUrl}/blog/${post.data.slug}`;
   const html = pageShell({
@@ -422,10 +433,11 @@ function writePost(post, key) {
       <h1>${escapeHtml(post.data.title)}</h1>
       <p class="lead">${escapeHtml(post.data.summary)}</p>
       ${cover}
+      ${downloadTop}
       <div class="post-body">
 ${post.html}
       </div>
-      ${download}
+      ${downloadBottom}
     </article>
   </div>
 </main>`
