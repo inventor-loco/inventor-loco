@@ -1,7 +1,7 @@
 ---
 title: Derrame Mina Los Bronces 2026. Medidas para el agua de consumo domiciliar.
 slug: contaminacion-agua-potable-santiago-osmosis-inversa
-date: 2026-12-19
+date: 2026-12-21
 summary: En esta nota revisamos el caso del derrame de la Mina Los Bronces en la Región Metropolitana de Chile, cómo ha afectado a la cuenca del río Mapocho y cómo podemos tomar medidas para obtener agua purificada en casa usando sistemas de ósmosis inversa.
 language: es
 cover: media/blog/santiago-agua/efe-rio-mapocho-emergencia-1.jpg
