@@ -217,8 +217,8 @@ function chrome(activeBlog) {
       <a href="/cv.html">CV</a>
       <a href="/publications.html" data-es="Publicaciones">Publications</a>
       <a href="/courses.html" data-es="Cursos">Courses</a>
-      <a href="/blog"${blogClass}>Blog</a>
       <a href="/donate.html" data-es="Donar">Donate</a>
+      <a href="/blog"${blogClass}>Blog</a>
     </div>
     <a href="/contact" class="nav-cta" data-es="Contacto">Contact</a>
     <div class="lang-toggle" role="group" aria-label="Language / Idioma">
@@ -240,8 +240,8 @@ function chrome(activeBlog) {
     <a href="/cv.html">CV</a>
     <a href="/publications.html" data-es="Publicaciones">Publications</a>
     <a href="/courses.html" data-es="Cursos">Courses</a>
-    <a href="/blog"${blogClass}>Blog</a>
     <a href="/donate.html" data-es="Donar">Donate</a>
+    <a href="/blog"${blogClass}>Blog</a>
     <a href="/contact" class="mobile-nav-cta" data-es="Contacto">Contact</a>
   </div>
 </nav>`;
@@ -288,6 +288,7 @@ ${footer()}
 <script>window.BLOG_MEDIA_BASE = ${JSON.stringify(mediaBaseUrl)};</script>
 <script src="/scripts/site-lang.js"></script>
 <script src="/scripts/blog-download.js"></script>
+<script src="/scripts/share.js"></script>
 </body>
 </html>
 `;
@@ -419,6 +420,10 @@ function writePost(post, key) {
     ? downloadBlock(post.data.download, key, 'bottom')
     : '';
   const canonical = `${siteUrl}/blog/${post.data.slug}`;
+  const shareBtn = `<button type="button" class="share-btn" data-share-btn data-share-url="${escapeHtml(canonical)}" data-share-title="${escapeHtml(post.data.title)}" aria-label="Share">
+        <svg viewBox="0 0 24 24" aria-hidden="true" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg>
+        <span data-share-label data-es="Compartir">Share</span>
+      </button>`;
   const html = pageShell({
     lang: post.data.language,
     title: `Vicente Matus, PhD | ${post.data.title}`,
@@ -427,7 +432,10 @@ function writePost(post, key) {
     body: `<main>
   <div class="wrap">
     <article class="shell section">
-      <p class="post-meta">${escapeHtml(formatDate(post.data.date, post.data.language))}</p>
+      <div class="post-meta-row">
+        <p class="post-meta">${escapeHtml(formatDate(post.data.date, post.data.language))}</p>
+        ${shareBtn}
+      </div>
       <h1>${escapeHtml(post.data.title)}</h1>
       <p class="lead">${escapeHtml(post.data.summary)}</p>
       ${cover}

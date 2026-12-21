@@ -160,7 +160,13 @@
         /* ── content pane ── */
         '<div class="slide-content-pane">' +
           '<div class="slide-header">' +
-            '<div class="slide-kicker" data-es="Unidad ' + unitNum + ' · Lección ' + lessonNum + '">Unit ' + unitNum + ' · Lesson ' + lessonNum + '</div>' +
+            '<div class="slide-kicker-row">' +
+              '<div class="slide-kicker" data-es="Unidad ' + unitNum + ' · Lección ' + lessonNum + '">Unit ' + unitNum + ' · Lesson ' + lessonNum + '</div>' +
+              '<button type="button" class="share-btn" onclick="window._course.shareLesson(' + idx + ', this)" aria-label="Share">' +
+                '<svg viewBox="0 0 24 24" aria-hidden="true" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg>' +
+                '<span data-share-label data-es="Compartir">Share</span>' +
+              '</button>' +
+            '</div>' +
             '<h1 class="slide-title"' + (lesson.title_es ? ' data-es="' + escHtml(lesson.title_es) + '"' : '') + '>' + escHtml(lesson.title) + '</h1>' +
             '<p class="slide-subtitle"' + (lesson.subtitle_es ? ' data-es="' + escHtml(lesson.subtitle_es) + '"' : '') + '>' + escHtml(lesson.subtitle || '') + '</p>' +
           '</div>' +
@@ -1038,6 +1044,72 @@
     return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
   }
 
+  function lessonPermalink(idx) {
+    var p = window.location.pathname || '/';
+    var marker = p.indexOf('/courses/');
+    var path = marker >= 0 ? p.slice(marker) : p;
+    return 'https://vmatus.com' + path + (typeof idx === 'number' ? '#' + (idx + 1) : '');
+  }
+
+  function copyFallback(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  function flashShareCopied(btn) {
+    var label = btn && btn.querySelector('[data-share-label]');
+    if (!label) return;
+    if (!btn.dataset.origLabel) btn.dataset.origLabel = label.textContent;
+    label.textContent = currentSiteLang() === 'es' ? 'Enlace copiado' : 'Link copied';
+    btn.classList.add('is-copied');
+    clearTimeout(btn._shareTimer);
+    btn._shareTimer = setTimeout(function () {
+      label.textContent = btn.dataset.origLabel;
+      btn.classList.remove('is-copied');
+    }, 1800);
+  }
+
+  function shareLesson(idx, btn) {
+    var url = lessonPermalink(idx);
+    var title = document.title;
+    var slide = document.getElementById('slide-' + idx);
+    var titleEl = slide && slide.querySelector('.slide-title');
+    if (titleEl && titleEl.textContent) title = titleEl.textContent + ' — ' + (window.COURSE && window.COURSE.title || 'Vicente Matus, PhD');
+
+    if (navigator.share) {
+      navigator.share({ title: title, url: url }).catch(function (err) {
+        if (err && err.name === 'AbortError') return;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () { flashShareCopied(btn); }, function () {
+            copyFallback(url);
+            flashShareCopied(btn);
+          });
+        } else {
+          copyFallback(url);
+          flashShareCopied(btn);
+        }
+      });
+      return;
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { flashShareCopied(btn); }, function () {
+        copyFallback(url);
+        flashShareCopied(btn);
+      });
+    } else {
+      copyFallback(url);
+      flashShareCopied(btn);
+    }
+  }
+
   /* ── 11. BOOT ────────────────────────────────────────────────── */
   function boot() {
     const course = window.COURSE;
@@ -1101,6 +1173,7 @@
       showCover:    showCover,
       downloadPDF:  downloadPDF,
       applyVideoLang: applyVideoLang,
+      shareLesson:  shareLesson,
     };
   }
 
