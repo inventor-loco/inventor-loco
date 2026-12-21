@@ -1,8 +1,18 @@
 {
+  "buildCommand": "node scripts/build-blog.mjs",
+  "outputDirectory": ".",
   "redirects": [
-    { "source": "/bio/", "destination": "/bio", "permanent": false }
+    { "source": "/bio/", "destination": "/bio", "permanent": false },
+    { "source": "/blog/", "destination": "/blog", "permanent": false },
+    { "source": "/contact/", "destination": "/contact", "permanent": false },
+    { "source": "/osmosis-santiago", "destination": "/blog/contaminacion-agua-potable-santiago-osmosis-inversa", "permanent": true },
+    { "source": "/osmosis-santiago/", "destination": "/blog/contaminacion-agua-potable-santiago-osmosis-inversa", "permanent": true },
+    { "source": "/osmosis-santiago.html", "destination": "/blog/contaminacion-agua-potable-santiago-osmosis-inversa", "permanent": true }
   ],
   "rewrites": [
-    { "source": "/bio", "destination": "/bio.html" }
+    { "source": "/bio", "destination": "/bio.html" },
+    { "source": "/blog", "destination": "/blog/index.html" },
+    { "source": "/blog/:slug", "destination": "/blog/:slug.html" },
+    { "source": "/contact", "destination": "/contact.html" }
   ]
 }

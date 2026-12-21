@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vicente Matus, PhD | Derrame Mina Los Bronces 2026. Medidas para el agua de consumo domiciliar.</title>
+  <meta name="description" content="En esta nota revisamos el caso del derrame de la Mina Los Bronces en la Región Metropolitana de Chile, cómo ha afectado a la cuenca del río Mapocho y cómo podemos tomar medidas para obtener agua purificada en casa usando sistemas de ósmosis inversa." />
+  <link rel="canonical" href="https://vmatus.com/blog/contaminacion-agua-potable-santiago-osmosis-inversa" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0d0d0d">
+  <link rel="stylesheet" href="/styles/icons.css" />
+  <link rel="stylesheet" href="/styles/main-pages.css" />
+  <link rel="stylesheet" href="/styles/blog.css" />
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="brand">
+      <svg class="brand-mark" aria-hidden="true" viewBox="0 0 180 180"><g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"><path d="M 22 38 L 50 138 L 78 38"/><path d="M 88 138 L 88 38 L 110 82 L 132 38 L 132 138"/><path d="M 150 72 L 150 138"/></g><circle fill="currentColor" cx="150" cy="42" r="9"/></svg>
+      <div class="brand-text">
+        <strong>Vicente Matus, PhD</strong>
+        <span>IDeTIC · ULPGC</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="/" data-es="Inicio">Home</a>
+      <a href="/cv.html">CV</a>
+      <a href="/publications.html" data-es="Publicaciones">Publications</a>
+      <a href="/courses.html" data-es="Cursos">Courses</a>
+      <a href="/blog" class="active">Blog</a>
+      <a href="/donate.html" data-es="Donar">Donate</a>
+    </div>
+    <a href="/contact" class="nav-cta" data-es="Contacto">Contact</a>
+    <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+      <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true" onclick="setSiteLang('en')" title="English">
+        <svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><rect width="60" height="30"/></clipPath><g clip-path="url(#ukc)"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 V30M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30M0,15 H60" stroke="#C8102E" stroke-width="6"/></g></svg>
+        EN
+      </button>
+      <button type="button" class="lang-btn" data-lang-btn="es" aria-pressed="false" onclick="setSiteLang('es')" title="Español">
+        <svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#AA151B"/><rect y="10" width="60" height="20" fill="#F1BF00"/></svg>
+        ES
+      </button>
+    </div>
+    <button class="nav-hamburger" aria-label="Toggle navigation" onclick="document.getElementById('mobile-nav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="/" data-es="Inicio">Home</a>
+    <a href="/cv.html">CV</a>
+    <a href="/publications.html" data-es="Publicaciones">Publications</a>
+    <a href="/courses.html" data-es="Cursos">Courses</a>
+    <a href="/blog" class="active">Blog</a>
+    <a href="/donate.html" data-es="Donar">Donate</a>
+    <a href="/contact" class="mobile-nav-cta" data-es="Contacto">Contact</a>
+  </div>
+</nav>
+<main>
+  <div class="wrap">
+    <article class="shell section">
+      <p class="post-meta">21 de diciembre de 2026</p>
+      <h1>Derrame Mina Los Bronces 2026. Medidas para el agua de consumo domiciliar.</h1>
+      <p class="lead">En esta nota revisamos el caso del derrame de la Mina Los Bronces en la Región Metropolitana de Chile, cómo ha afectado a la cuenca del río Mapocho y cómo podemos tomar medidas para obtener agua purificada en casa usando sistemas de ósmosis inversa.</p>
+      <img class="post-cover" src="/media/blog/santiago-agua/efe-rio-mapocho-emergencia-1.jpg" alt="Tramo del río Mapocho con coloración verdosa lechosa tras el episodio de contaminación en diciembre de 2026.">
+      <div class="card download-card download-card-top" data-ro-download-card="top">
+  <form class="form-grid download-form" data-ro-download-form="top" novalidate>
+    <div class="pdf-cta">
+      <svg class="pdf-icon" viewBox="0 0 32 40" aria-hidden="true" focusable="false"><path fill="#dc2626" d="M4 0h16l8 8v32H4V0z"/><path fill="#b91c1c" d="M20 0v8h8z"/><rect x="7" y="22" width="18" height="10" rx="1.5" fill="#fff"/><text x="16" y="29.4" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="7.2" font-weight="700" fill="#dc2626">PDF</text></svg>
+      <div>
+        <div class="section-kicker">PDF</div>
+        <h2>Estudio en PDF</h2>
+        <p class="section-sub">Si quieres obtener la comparativa de precios de filtros de RO e instaladores ingresa tu email.</p>
+      </div>
+    </div>
+    <input type="hidden" name="access_key" value="f78f387c-5f7e-4a5e-8c09-cbc725cfe26c">
+    <input type="hidden" name="subject" value="Estudio Mercado RO Santiago - Descarga PDF">
+    <input type="hidden" name="source" value="Estudio Mercado RO Santiago - Descarga PDF">
+    <input type="hidden" name="message" value="Solicitud de descarga del PDF. Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026).">
+    <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+    <div class="frow-2">
+      <label>
+        <span>Nombre</span>
+        <input type="text" name="name" id="name-top" autocomplete="name" maxlength="120" />
+      </label>
+      <label>
+        <span>Correo electrónico</span>
+        <input type="email" name="email" id="email-top" autocomplete="email" inputmode="email" maxlength="254" placeholder="correo@ejemplo.com" required />
+      </label>
+    </div>
+    <label class="consent">
+      <input type="checkbox" name="consentimiento" id="consentimiento-top" value="Acepto recibir comunicaciones comerciales y novedades por correo electrónico." required aria-describedby="consent-note-top" />
+      <span>Acepto recibir comunicaciones comerciales y novedades por correo electrónico.</span>
+    </label>
+    <p id="consent-note-top" class="muted consent-note">Podemos darnos de baja en cualquier momento respondiendo a cualquiera de estos correos.</p>
+    <div class="row-actions">
+      <button type="submit" class="btn submit-btn"><svg class="pdf-icon" viewBox="0 0 32 40" aria-hidden="true" focusable="false"><path fill="#dc2626" d="M4 0h16l8 8v32H4V0z"/><path fill="#b91c1c" d="M20 0v8h8z"/><rect x="7" y="22" width="18" height="10" rx="1.5" fill="#fff"/><text x="16" y="29.4" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="7.2" font-weight="700" fill="#dc2626">PDF</text></svg><span>Descargar estudio en PDF</span></button>
+      <span class="form-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+  <div class="download-ready" hidden>
+    <h2>El PDF está listo para descargar</h2>
+    <p>Si la descarga no empieza sola, podemos usar el botón.</p>
+    <div class="row-actions">
+      <a class="btn pdf-link" href="/revision-mercado-osmosis-inversa-santiago-dic2026.pdf" data-media-file="revision-mercado-osmosis-inversa-santiago-dic2026.pdf" download="revision-mercado-osmosis-inversa-santiago-dic2026.pdf"><svg class="pdf-icon" viewBox="0 0 32 40" aria-hidden="true" focusable="false"><path fill="#dc2626" d="M4 0h16l8 8v32H4V0z"/><path fill="#b91c1c" d="M20 0v8h8z"/><rect x="7" y="22" width="18" height="10" rx="1.5" fill="#fff"/><text x="16" y="29.4" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="7.2" font-weight="700" fill="#dc2626">PDF</text></svg><span>Descargar estudio en PDF</span></a>
+    </div>
+    <p>Si compramos un sistema de ósmosis inversa, podemos compartir el modelo, el precio pagado y cómo fue la instalación o la mantención desde la <a href="/contact">página de contacto</a>.</p>
+  </div>
+  <noscript>
+    <p class="note">Para descargar el PDF hace falta JavaScript activado en el navegador.</p>
+  </noscript>
+</div>
+      <div class="post-body">
+<h2>Derrame de Los Bronces en la cuenca del Mapocho</h2>
+<p>El 25 de noviembre de 2026, un rebalse de solución ácida con manganeso desde la faena Los Bronces, de Anglo American, alcanzó el estero San Francisco, afluente del río Mapocho.</p>
+<figure><img src="/media/blog/santiago-agua/efe-rio-mapocho-emergencia-1.jpg" alt="Tramo del río Mapocho con coloración verdosa lechosa tras el episodio de contaminación en diciembre de 2026."><figcaption>Tramo del río Mapocho con coloración verdosa en la cuenca alta y media durante la emergencia de diciembre de 2026. Fuente: <a href="https://efe.com/medio-ambiente/2026-12-21/chile-emergencia-contaminacion-rio-mapocho/">Agencia EFE</a>, España, Javier Torres.</figcaption></figure>
+<h2>Zona afectada: cuenca del río Mapocho y Región Metropolitana</h2>
+<p>La zona afectada es la cuenca del río Mapocho, subcuenca del río Maipo, en la Región Metropolitana. La faena Los Bronces está en Lo Barnechea, provincia de Santiago. Las descargas llegaron al estero San Francisco y al río Mapocho.</p>
+<p>Las seis plantas detenidas de Aguas Cordillera abastecen habitualmente a sectores de Lo Barnechea, Vitacura y Las Condes, en la provincia de Santiago. En esas tres comunas el suministro se mantuvo con agua del río Maipo y de fuentes subterráneas. El resto de la Región Metropolitana se abastece principalmente desde la cuenca del Maipo.</p>
+<p>El 19 de diciembre de 2026 el Gobierno decretó alerta sanitaria en la Región Metropolitana y ordenó cerrar las bocatomas de los 19 canales de riego del río Mapocho en la Región Metropolitana. Esos canales conectan el cauce con zonas agrícolas y con áreas aguas abajo. La Sociedad Nacional de Agricultura advirtió que cerca de 32 mil hectáreas dependen de ese riego. El cierre de las bocatomas no demuestra, por sí solo, que los cultivos hayan quedado contaminados. Sí muestra que la zona afectada incluye el riego agrícola y las áreas aguas abajo, además del agua de la llave en la provincia de Santiago.</p>
+<figure><img src="/media/blog/santiago-agua/efe-rio-mapocho-emergencia-2.jpg" alt="Cauce contaminado del río Mapocho pasando junto a un corral de ganado en la Región Metropolitana."><figcaption>Aguas alteradas del río Mapocho junto a un sector ganadero de la cuenca, en el contexto del cierre preventivo de 19 canales de riego. Fuente: Agencia EFE, España, Javier Torres.</figcaption></figure>
+<figure><img src="/media/blog/santiago-agua/mapa-cuenca-mapocho-satelital.png" alt="Mapa satelital de la cuenca alta y media del río Mapocho en la Región Metropolitana, desde la faena minera Los Bronces hasta el curso medio, mostrando el estero San Francisco, la confluencia en La Ermita y Corral Quemado, la planta San Antonio de Aguas Cordillera y los límites comunales de Lo Barnechea, Vitacura y Las Condes."><figcaption>Mapa satelital de la cuenca alta y media del río Mapocho en la Región Metropolitana: recorrido desde la faena minera Los Bronces (Anglo American) por el estero o río San Francisco hasta la confluencia en La Ermita y Corral Quemado, la planta San Antonio de Aguas Cordillera y las comunas de Lo Barnechea, Vitacura y Las Condes, en la provincia de Santiago, junto a los 19 canales de riego del río Mapocho en la Región Metropolitana cerrados el 19 de diciembre de 2026. Fuentes: imágenes satelitales de Esri, Maxar y Earthstar Geographics; hidrografía y límites comunales de OpenStreetMap; datos de contingencia de SMA, Aguas Andinas y SENAPRED (nov.-dic. 2026).</figcaption></figure>
+<h2>Mediciones de manganeso y plantas de tratamiento detenidas</h2>
+<p>El 14 de diciembre de 2026, Aguas Andinas midió concentraciones de manganeso de hasta 8,28 mg/L en el agua cruda de captación. Esa condición obligó a detener 6 de las 8 plantas de tratamiento de Aguas Cordillera.</p>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Referencia / medición</th><th style="text-align:left">Tipo de agua</th><th style="text-align:right">Concentración de manganeso (mg/L)</th><th style="text-align:right">Relación con límite NCh 409/1 (0,10 mg/L)</th><th style="text-align:left">Fecha / contexto</th></tr></thead><tbody><tr><td style="text-align:left">Norma Chilena NCh 409/1 (límite máximo)</td><td style="text-align:left">Agua potable</td><td style="text-align:right">0,10</td><td style="text-align:right">1,0x</td><td style="text-align:left">Norma vigente en Chile</td></tr><tr><td style="text-align:left">Umbral operativo plantas Aguas Cordillera</td><td style="text-align:left">Agua cruda (entrada a planta)</td><td style="text-align:right">0,60</td><td style="text-align:right">6,0x</td><td style="text-align:left">Referencia operativa informada por la sanitaria</td></tr><tr><td style="text-align:left">Medición SMA en Estero San Francisco</td><td style="text-align:left">Agua cruda (cauce superficial)</td><td style="text-align:right">7,012</td><td style="text-align:right">70,1x</td><td style="text-align:left">Base de formulación de 3 cargos SMA (17 dic. 2026)</td></tr><tr><td style="text-align:left">Peak captación Aguas Andinas en río Mapocho</td><td style="text-align:left">Agua cruda (punto de captación)</td><td style="text-align:right">8,28</td><td style="text-align:right">82,8x</td><td style="text-align:left">Lunes 14 dic. 2026; 6 de 8 plantas detenidas preventivamente</td></tr></tbody></table></div>
+<p>Las mediciones de 7,012 y 8,28 mg/L corresponden a agua cruda en cauce o captación, no a agua potable distribuida. El 19 de diciembre de 2026 SENAPRED informó una nueva descarga (~340 L/s) desde Los Bronces y el Segundo Tribunal Ambiental autorizó la paralización temporal de la faena por 10 días. Fuentes: Norma Chilena NCh 409/1; TVN.cl (15 dic. 2026); REDIMIN / SMA (18 dic. 2026); Ex-Ante (19 dic. 2026).</p>
+<figure><img src="/media/blog/santiago-agua/grafico-manganeso-santiago-nch409.png" alt="Gráfico de barras horizontales comparando el límite de manganeso en agua potable NCh 409/1 (0,10 mg/L), el umbral operativo de las plantas de Aguas Cordillera (0,60 mg/L), la medición de la SMA en el estero San Francisco (7,01 mg/L) y el peak de captación de Aguas Andinas del 14 de diciembre de 2026 (8,28 mg/L)."><figcaption>Concentración de manganeso en agua cruda durante el episodio Los Bronces (dic. 2026) frente al límite chileno de agua potable (NCh 409/1: 0,10 mg/L). Elaboración propia con datos de NCh 409/1, TVN.cl / Aguas Andinas y REDIMIN / SMA.</figcaption></figure>
+<figure><img src="/media/blog/santiago-agua/efe-rio-mapocho-emergencia-4.jpg" alt="Fotografía aérea del río Mapocho con sus aguas teñidas por la contaminación en la Región Metropolitana, el 19 de diciembre de 2026."><figcaption>Vista aérea del río Mapocho con sus aguas alteradas durante la emergencia de diciembre de 2026 en la Región Metropolitana. Fuente: Agencia EFE, España, Javier Torres.</figcaption></figure>
+<h2>Declaración de la SISS sobre el agua de la llave</h2>
+<p>La Superintendencia de Servicios Sanitarios (SISS) declaró que el agua de la llave seguía siendo potable. Aguas Andinas informó que el agua de las plantas detenidas no ingresó a la red domiciliaria. El episodio mostró, aun así, la vulnerabilidad de la infraestructura urbana de agua potable ante una contaminación aguas arriba, y lo limitada que es la visibilidad de un hogar sobre el agua que recibe.</p>
+<h2>Casos anteriores, como el de Flint, Michigan (EE.UU.)</h2>
+<p>Entre los casos anteriores, como el de Flint, Michigan (EE.UU.), hay episodios en los que la red de agua potable dejó de ser una garantía suficiente para el consumo en el hogar. En 2014, la ciudad de Flint cambió su fuente de agua sin un control de corrosión adecuado. El plomo se disolvió desde las cañerías de las viviendas. Durante un tiempo, las autoridades sostuvieron que el agua de la llave era segura. El caso produjo daños de salud graves y duraderos, incluido daño neurológico en niños, antes de que el problema fuera reconocido y corregido.</p>
+<p>La zona expuesta fue la ciudad de Flint, dentro del condado de Genesee. Los CDC estiman que unos 99.000 residentes de la ciudad quedaron expuestos al plomo entre el 25 de abril de 2014 y el 15 de octubre de 2015. Un análisis espacial de plomo en sangre infantil no encontró un aumento significativo fuera de la ciudad, en el resto del área estudiada del condado.</p>
+<figure><img src="/media/blog/santiago-agua/mapa-flint-michigan-satelital.png" alt="Mapa satelital de la ciudad de Flint y el río Flint en el condado de Genesee, Michigan, mostrando el límite municipal, la ubicación de la planta de tratamiento de agua de Flint y la orientación hacia el lago Hurón."><figcaption>Mapa satelital de la ciudad de Flint y el río Flint (condado de Genesee, Michigan, EE. UU.): límite municipal donde cerca de 99.000 residentes estuvieron expuestos a agua con plomo entre abril de 2014 y octubre de 2015 (CDC), recorrido del río Flint y ubicación de la planta de tratamiento municipal (4500 N Dort Hwy), junto a la referencia hacia el lago Hurón (fuente original de la red de Detroit, DWSD). Fuentes: imágenes satelitales de Esri, Maxar y Earthstar Geographics; límites e hidrografía de OpenStreetMap; referencia sanitaria de U.S. EPA y CDC.</figcaption></figure>
+<figure><img src="/media/blog/santiago-agua/flint-infografia-original.png" alt="Infografía original en inglés de Compound Interest sobre la química de la crisis del agua en Flint, mostrando la formación de trihalometanos, la relación cloruro-sulfato y cómo la falta de ortofosfatos provocó la liberación de plomo desde las cañerías."><figcaption>Infografía original en inglés sobre la química de la crisis de Flint: aumento de la corrosividad al cambiar al río Flint (relación cloruro-sulfato de 1,60 frente a 0,45 en la red de Detroit) y liberación de plomo por ausencia de control anticorrosivo con ortofosfatos. Fuente: Andy Brunning, <a href="https://www.compoundchem.com/2016/01/25/flint-water/">Compound Interest</a> (2016), licencia CC BY-NC-ND 4.0.</figcaption></figure>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Referencia / muestreo</th><th style="text-align:right">Concentración de plomo (ppb)</th><th style="text-align:right">Relación con nivel de acción EPA (15 ppb)</th><th style="text-align:left">Observación técnica</th></tr></thead><tbody><tr><td style="text-align:left">Nivel de acción U.S. EPA (Lead and Copper Rule)</td><td style="text-align:right">15</td><td style="text-align:right">1,0x</td><td style="text-align:left">Se aplica al percentil 90 de viviendas de alto riesgo</td></tr><tr><td style="text-align:left">Percentil 90 estudio Virginia Tech (252 viviendas, sep. 2015)</td><td style="text-align:right">25</td><td style="text-align:right">1,7x</td><td style="text-align:left">40,1% de las muestras (101 de 252) superó 5 ppb</td></tr><tr><td style="text-align:left">Vivienda LeeAnne Walters, prueba municipal (feb. 2015)</td><td style="text-align:right">104</td><td style="text-align:right">6,9x</td><td style="text-align:left">Muestra tomada por la Ciudad de Flint con prepurga</td></tr><tr><td style="text-align:left">Máximo en primer flujo, Virginia Tech (120 viviendas, ago. 2015)</td><td style="text-align:right">158</td><td style="text-align:right">10,5x</td><td style="text-align:left">20% de las 120 viviendas iniciales superó 15 ppb</td></tr><tr><td style="text-align:left">Vivienda LeeAnne Walters, prueba municipal (mar. 2015)</td><td style="text-align:right">397</td><td style="text-align:right">26,5x</td><td style="text-align:left">Segunda prueba municipal; una muestra tras 45 s de purga en el estudio llegó a 1.051 ppb</td></tr></tbody></table></div>
+<p>Fuentes: U.S. EPA (Lead and Copper Rule); Virginia Tech Flint Water Study (reportes del 24 ago., 31 ago. y 8 sep. 2015).</p>
+<figure><img src="/media/blog/santiago-agua/grafico-plomo-flint-epa.png" alt="Gráfico de barras horizontales comparando el nivel de acción de plomo de la EPA (15 ppb) con las mediciones domiciliarias de Flint en 2015: percentil 90 de Virginia Tech (25 ppb), pruebas municipales en la vivienda de LeeAnne Walters (104 y 397 ppb) y máximo en primer flujo de Virginia Tech (158 ppb)."><figcaption>Concentración de plomo medida en viviendas de Flint, Michigan (2015) frente al nivel de acción de la EPA (15 ppb). Elaboración propia con datos de U.S. EPA y Virginia Tech Flint Water Study.</figcaption></figure>
+<h2>Efectos medidos de la crisis de Flint</h2>
+<p>Flint importa como referencia porque hay datos longitudinales revisados por pares, de varios años, sobre efectos reales en salud, demografía y educación.</p>
+<p>Hanna-Attisha y coautores, en <em>American Journal of Public Health</em> (2016), documentaron que la proporción de niños menores de 5 años con niveles elevados de plomo en sangre se duplicó de 2,4% a 4,9%, y subió a 6,6% en los barrios de mayor exposición.</p>
+<p>Zahran y coautores, en <em>PNAS</em> (2018), y un reporte de <em>Science</em> del mismo año, documentaron al menos 87 casos y 12 muertes por legionelosis entre 2014 y 2015. El riesgo fue 6,3 veces mayor para residentes de Flint. Cerca del 80% de los casos se atribuyó al cambio de fuente y a la caída del cloro libre residual.</p>
+<p>Grossman y Slusky, en <em>Demography</em> (2019), encontraron una caída del 12% en la tasa de fertilidad en Flint y un deterioro en la salud al nacer respecto de otras ciudades de Michigan.</p>
+<p>Trejo, Yeomans-Maldonado y Jacob, en <em>Science Advances</em> (2024), analizaron registros escolares longitudinales de Michigan hasta 2019. Hallaron una caída de 0,14 desviaciones estándar en matemáticas y un aumento en la clasificación de necesidades educativas especiales, incluso en hogares con cañerías de cobre.</p>
+<h2>Casos recientes de contaminación del agua potable en América Latina</h2>
+<p>En América Latina hay casos recientes en los que una falla de planta, un pozo o un derrame aguas arriba interrumpió o contaminó el agua de consumo de una ciudad o de una cuenca.</p>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Caso</th><th style="text-align:left">Fecha</th><th style="text-align:left">Qué ocurrió</th><th style="text-align:left">Alcance documentado</th></tr></thead><tbody><tr><td style="text-align:left">Osorno, Región de Los Lagos, Chile</td><td style="text-align:left">Julio 2019</td><td style="text-align:left">Derrame de petróleo diésel en la planta de agua potable Caipulli de Essal</td><td style="text-align:left">La ciudad quedó 10 días sin suministro. El acuerdo colectivo Essal-Sernac fijó $5.126 millones CLP en compensaciones</td></tr><tr><td style="text-align:left">Alcaldía Benito Juárez, Ciudad de México, México</td><td style="text-align:left">Abril 2024; confirmación química en mayo 2025</td><td style="text-align:left">Contaminación en la red municipal desde el Pozo Alfonso XIII</td><td style="text-align:left">Afectó a más de 20.000 habitantes. En mayo de 2025 la SGIRPC confirmó diésel degradado y descartó reactivar el pozo</td></tr><tr><td style="text-align:left">Cuenca del río Sonora, México</td><td style="text-align:left">Agosto 2014; seguimiento a 10 años en 2023 y 2024</td><td style="text-align:left">Derrame minero de ácido y metales pesados desde Buenavista del Cobre, de Grupo México</td><td style="text-align:left">Afectó a unos 22.000 habitantes. Un dictamen técnico de SEMARNAT e IMTA (2023) confirmó persistencia de arsénico, plomo, cadmio y mercurio en agua, aire y suelo casi una década después</td></tr><tr><td style="text-align:left">Mariana y cuenca del río Doce, Minas Gerais, Brasil</td><td style="text-align:left">Noviembre 2015</td><td style="text-align:left">Colapso de las represas de relaves de Samarco, de Vale y BHP</td><td style="text-align:left">La pluma minera avanzó cientos de kilómetros por el río Doce y obligó a suspender captaciones de agua potable río abajo, como en Governador Valadares, con unos 280.000 habitantes a 300 km</td></tr></tbody></table></div>
+<p>Fuentes: Emol y BioBioChile (Osorno, 2019); Heraldo de México (Benito Juárez, 2025); El País (río Sonora, 2024); Agência Brasil (río Doce, 2015).</p>
+<h2>Verificación y tratamiento del agua en el punto de consumo</h2>
+<p>Si confiamos en el agua potable municipal sin verificarla ni tratarla en el punto de uso, podemos quedar expuestos a metales pesados y a daños de salud de larga duración. La declaración oficial describe la red. Esa declaración no reemplaza una medición en nuestros hogares ni una barrera en la llave donde consumimos el agua.</p>
+<aside class="post-highlight">Resolver el agua en nuestros hogares es la acción que tenemos a mano. Los productos que consumimos en supermercados y restoranes todavía están expuestos.</aside>
+<h2>Ósmosis inversa residencial y metales pesados</h2>
+<p>La ósmosis inversa residencial es una tecnología de membrana probada para reducir metales pesados disueltos, entre ellos manganeso y plomo, y otros contaminantes disueltos en el punto de consumo. El resultado depende del equipo, de la instalación y de la mantención. No sustituye la información de la sanitaria ni de la SISS. Nos agrega una barrera en el punto donde consumimos el agua.</p>
+<figure><img src="/media/blog/santiago-agua/osmosis-inversa-bajo-fregadero.jpg" alt="Fotografía de una instalación real de un sistema residencial de ósmosis inversa bajo un lavaplatos, con sus tres vasos de prefiltración, etapa de membrana, estanque presurizado y salida dedicada sobre la cubierta."><figcaption>Instalación doméstica real de un sistema de ósmosis inversa de 5 etapas bajo el lavaplatos: vasos de prefiltración a la izquierda, estanque presurizado al fondo para asegurar flujo constante y salida dedicada de agua purificada sobre la cubierta. Fotografía: Vicente Matus.</figcaption></figure>
+<h2>Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026)</h2>
+<p>La revisión de diciembre de 2026 compara equipos, repuestos, instalación, mantención, suscripciones y el costo total a tres años. El PDF tiene 17 páginas.</p>
+<div class="table-scroll"><table><thead><tr><th style="text-align:left">Alternativa (horizonte 36 meses)</th><th style="text-align:left">Modalidad</th><th style="text-align:right">Equipo + instalación (CLP)</th><th style="text-align:right">Repuestos o cuotas 3 años (CLP)</th><th style="text-align:right">Costo total 3 años (CLP)</th><th style="text-align:right">Equivalente mensual (CLP)</th></tr></thead><tbody><tr><td style="text-align:left">Humboldt (Sodimac) + inst. Sodimac + repuestos estándar 10&quot;</td><td style="text-align:left">Compra (autogestión)</td><td style="text-align:right">$149.980</td><td style="text-align:right">$127.130</td><td style="text-align:right">$277.110</td><td style="text-align:right">$7.698</td></tr><tr><td style="text-align:left">BloomFiltra STD + inst. mediana RM + repuestos estándar 10&quot;</td><td style="text-align:left">Compra (autogestión)</td><td style="text-align:right">$154.980</td><td style="text-align:right">$127.130</td><td style="text-align:right">$282.110</td><td style="text-align:right">$7.836</td></tr><tr><td style="text-align:left">Vigahome sin bomba + inst. Vigahome RM + repuestos</td><td style="text-align:left">Compra (autogestión)</td><td style="text-align:right">$179.980</td><td style="text-align:right">$119.960</td><td style="text-align:right">$299.940</td><td style="text-align:right">$8.332</td></tr><tr><td style="text-align:left">Vigahome con bomba + inst. Vigahome RM + repuestos</td><td style="text-align:left">Compra (autogestión)</td><td style="text-align:right">$249.980</td><td style="text-align:right">$119.960</td><td style="text-align:right">$369.940</td><td style="text-align:right">$10.276</td></tr><tr><td style="text-align:left">Fontal llave en mano + 5 recambios técnicos semestrales</td><td style="text-align:left">Compra + servicio técnico</td><td style="text-align:right">$229.900</td><td style="text-align:right">$290.000</td><td style="text-align:right">$519.900</td><td style="text-align:right">$14.442</td></tr><tr><td style="text-align:left">ZeroWater Zero 10 RO ($16.900/mes)</td><td style="text-align:left">Suscripción RO</td><td style="text-align:right">$0</td><td style="text-align:right">$608.400</td><td style="text-align:right">$608.400</td><td style="text-align:right">$16.900</td></tr><tr><td style="text-align:left">Nahua Comfort RO ($19.900/mes)</td><td style="text-align:left">Suscripción RO</td><td style="text-align:right">$0</td><td style="text-align:right">$716.400</td><td style="text-align:right">$716.400</td><td style="text-align:right">$19.900</td></tr><tr><td style="text-align:left">Fontus Direct Flow RO ($22.000/mes)</td><td style="text-align:left">Suscripción RO</td><td style="text-align:right">$0</td><td style="text-align:right">$792.000</td><td style="text-align:right">$792.000</td><td style="text-align:right">$22.000</td></tr><tr><td style="text-align:left">Maihue Greenbio Rebalance RO ($28.205/mes PAT + $20.000 inst.)</td><td style="text-align:left">Suscripción RO</td><td style="text-align:right">$20.000</td><td style="text-align:right">$1.015.380</td><td style="text-align:right">$1.035.380</td><td style="text-align:right">$28.761</td></tr></tbody></table></div>
+<p>Supuestos de recambio autogestionado para formato estándar de 10 pulgadas (3 años): 2 kits anuales de 3 prefiltros ($12.690 c/u), 1 postfiltro anual ($10.000) y 1 membrana 75 GPD en el año 2 ($20.990), total $127.130. Formato Vigahome: 1 kit anual de prefiltros ($29.990) y 1 membrana al año 2 ($29.990), total $119.960. Fuente: Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026), precios públicos verificados en Chile (CLP IVA incluido).</p>
+<figure><img src="/media/blog/santiago-agua/grafico-costo-3-anos-ro-santiago.png" alt="Gráfico de barras horizontales apiladas comparando el costo total a 3 años de equipos propios de ósmosis inversa con instalación y repuestos (entre 277.110 y 369.940 pesos chilenos) frente a compra con servicio técnico (519.900 pesos) y suscripciones mensuales de ósmosis inversa (entre 608.400 y 1.035.380 pesos)."><figcaption>Costo total acumulado a 36 meses para ósmosis inversa residencial (compra de equipo propio frente a suscripción mensual, CLP IVA incluido). Elaboración propia a partir de la Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026).</figcaption></figure>
+<h2>Fuentes y referencias</h2>
+<ul><li>Norma Chilena NCh 409/1 (límite de manganeso 0,10 mg/L): <a href="https://www7.uc.cl/sw_educ/hidrologia/Capitulo_1/modulo1/nch409.html">https://www7.uc.cl/sw_educ/hidrologia/Capitulo_1/modulo1/nch409.html</a></li><li>TVN.cl (15 dic. 2026), <em>Manganeso en el Mapocho: ¿de dónde viene el agua que hoy sale de la llave?</em>: <a href="https://www.tvn.cl/noticias/manganeso-en-el-mapocho-de-donde-viene-el-agua-que-hoy-sale-de-la-llave">https://www.tvn.cl/noticias/manganeso-en-el-mapocho-de-donde-viene-el-agua-que-hoy-sale-de-la-llave</a></li><li>CIPER Chile (17 dic. 2026), <em>Los Bronces: lo que la RCA permitía y lo que realmente ocurrió</em>: <a href="https://www.ciperchile.cl/2026/12/17/los-bronces-lo-que-la-rca-permitia-y-lo-que-realmente-ocurrio/">https://www.ciperchile.cl/2026/12/17/los-bronces-lo-que-la-rca-permitia-y-lo-que-realmente-ocurrio/</a></li><li>Agencia EFE (Javier Torres, 21 dic. 2026), <em>Chile busca contener la emergencia por la contaminación en un río</em>: <a href="https://efe.com/medio-ambiente/2026-12-21/chile-emergencia-contaminacion-rio-mapocho/">https://efe.com/medio-ambiente/2026-12-21/chile-emergencia-contaminacion-rio-mapocho/</a></li><li>REDIMIN (18 dic. 2026), <em>Derrame de Los Bronces elevó el manganeso del Mapocho a casi 12 veces el límite operativo de las plantas de agua potable</em>: <a href="https://www.redimin.cl/derrame-de-los-bronces-elevo-el-manganeso-del-mapocho-a-casi-12-veces-el-limite-operativo-de-las-plantas-de-agua-potable">https://www.redimin.cl/derrame-de-los-bronces-elevo-el-manganeso-del-mapocho-a-casi-12-veces-el-limite-operativo-de-las-plantas-de-agua-potable</a></li><li>Ex-Ante (19 dic. 2026), <em>Superintendencia pide paralizar Anglo American Los Bronces</em>: <a href="https://www.ex-ante.cl/nacional/piden-paralizar-anglo-american-los-bronces/">https://www.ex-ante.cl/nacional/piden-paralizar-anglo-american-los-bronces/</a></li><li>Virginia Tech Flint Water Study (8 sep. 2015), <em>Our sampling of 252 homes demonstrates a high lead in water risk</em>: <a href="https://flintwaterstudy.org/2015/09/our-sampling-of-252-homes-demonstrates-a-high-lead-in-water-risk-flint-should-be-failing-to-meet-the-epa-lead-and-copper-rule/">https://flintwaterstudy.org/2015/09/our-sampling-of-252-homes-demonstrates-a-high-lead-in-water-risk-flint-should-be-failing-to-meet-the-epa-lead-and-copper-rule/</a></li><li>Virginia Tech Flint Water Study (31 ago. 2015), <em>Analysis of water samples from an additional 72 Flint homes are concerning</em>: <a href="https://flintwaterstudy.org/2015/08/analysis-of-water-samples-from-an-additional-72-flint-homes-are-concerning-as-well/">https://flintwaterstudy.org/2015/08/analysis-of-water-samples-from-an-additional-72-flint-homes-are-concerning-as-well/</a></li><li>Virginia Tech Flint Water Study (24 ago. 2015), <em>Hazardous Waste-levels of Lead found in a Flint household's water</em>: <a href="https://flintwaterstudy.org/2015/08/hazardous-waste-levels-of-lead-found-in-a-flint-households-water/">https://flintwaterstudy.org/2015/08/hazardous-waste-levels-of-lead-found-in-a-flint-households-water/</a></li><li>Andy Brunning, Compound Interest (2016), <em>The Flint Water Crisis</em>: <a href="https://www.compoundchem.com/2016/01/25/flint-water/">https://www.compoundchem.com/2016/01/25/flint-water/</a></li><li>CNN Chile (4 dic. 2026), comunas abastecidas por las plantas detenidas: <a href="https://www.cnnchile.com/pais/contaminacion-rio-mapocho-los-bronces-comunas-afectadas-agua-potable/">https://www.cnnchile.com/pais/contaminacion-rio-mapocho-los-bronces-comunas-afectadas-agua-potable/</a></li><li>La Tercera (19 dic. 2026), cierre de 19 bocatomas de riego: <a href="https://www.latercera.com/nacional/noticia/nuevo-derrame-de-anglo-american-autoridades-descartan-danos-en-agua-potable-y-cierran-19-bocatomas-de-riego/">https://www.latercera.com/nacional/noticia/nuevo-derrame-de-anglo-american-autoridades-descartan-danos-en-agua-potable-y-cierran-19-bocatomas-de-riego/</a></li><li>Sociedad Nacional de Agricultura (19 dic. 2026), hectáreas que dependen del riego del Mapocho: <a href="https://www.radioagricultura.cl/noticias/nacional/sna-advierte-impacto-contaminacion-mapocho-32-mil-hectareas_20261219/">https://www.radioagricultura.cl/noticias/nacional/sna-advierte-impacto-contaminacion-mapocho-32-mil-hectareas_20261219/</a></li><li>CDC, exposición al plomo en la ciudad de Flint: <a href="https://www.cdc.gov/orr/responses/flint-michigan-water-contamination.html">https://www.cdc.gov/orr/responses/flint-michigan-water-contamination.html</a></li><li>Hanna-Attisha y coautores (2016), análisis espacial del plomo en sangre infantil en Flint: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4985856/">https://pmc.ncbi.nlm.nih.gov/articles/PMC4985856/</a></li><li>Hanna-Attisha y coautores, <em>American Journal of Public Health</em> (2016), plomo en sangre infantil en Flint: <a href="https://pubmed.ncbi.nlm.nih.gov/26691115/">https://pubmed.ncbi.nlm.nih.gov/26691115/</a></li><li>Zahran y coautores, <em>PNAS</em> (2018), legionelosis en Flint: <a href="https://pubmed.ncbi.nlm.nih.gov/29432149/">https://pubmed.ncbi.nlm.nih.gov/29432149/</a></li><li><em>Science</em> (2018), cloro residual y el brote de legionelosis en Flint: <a href="https://www.science.org/content/article/was-flint-s-deadly-legionnaires-epidemic-caused-low-chlorine-levels-water-supply">https://www.science.org/content/article/was-flint-s-deadly-legionnaires-epidemic-caused-low-chlorine-levels-water-supply</a></li><li>Grossman y Slusky, <em>Demography</em> (2019), fertilidad y salud al nacer en Flint: <a href="https://link.springer.com/article/10.1007/s13524-019-00831-0">https://link.springer.com/article/10.1007/s13524-019-00831-0</a></li><li>Trejo, Yeomans-Maldonado y Jacob, <em>Science Advances</em> (2024), impacto educativo de la crisis de Flint: <a href="https://www.science.org/doi/10.1126/sciadv.adk4737">https://www.science.org/doi/10.1126/sciadv.adk4737</a></li><li>Emol (22 nov. 2019), compensación Essal-Sernac por el corte de agua en Osorno: <a href="https://www.emol.com/noticias/Economia/2019/11/22/968108/essal-compensacion-corte-agua-osorno.html">https://www.emol.com/noticias/Economia/2019/11/22/968108/essal-compensacion-corte-agua-osorno.html</a></li><li>BioBioChile (18 jul. 2019), errores de Essal y del Gobierno en la crisis de Osorno: <a href="https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2019/07/18/una-serie-de-eventos-desafortunados-los-errores-essal-y-el-gobierno-en-la-crisis-de-osorno.shtml">https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2019/07/18/una-serie-de-eventos-desafortunados-los-errores-essal-y-el-gobierno-en-la-crisis-de-osorno.shtml</a></li><li>Heraldo de México (16 may. 2025), confirmación de diésel en el agua de Benito Juárez: <a href="https://heraldodemexico.com.mx/nacional/2025/5/16/confirman-que-contaminacion-en-agua-de-benito-juarez-fue-por-diesel-699605.html">https://heraldodemexico.com.mx/nacional/2025/5/16/confirman-que-contaminacion-en-agua-de-benito-juarez-fue-por-diesel-699605.html</a></li><li>El País (6 ago. 2024), <em>El desastre del río Sonora: 10 años de contaminación y promesas incumplidas</em>: <a href="https://elpais.com/mexico/2024-08-06/el-desastre-del-rio-sonora-10-anos-de-contaminacion-y-promesas-incumplidas.html">https://elpais.com/mexico/2024-08-06/el-desastre-del-rio-sonora-10-anos-de-contaminacion-y-promesas-incumplidas.html</a></li><li>Agência Brasil (nov. 2015), corte de agua en ciudades del río Doce: <a href="https://agenciabrasil.ebc.com.br/en/geral/noticia/2015-11/towns-located-along-rio-doce-river-cut-water-supply">https://agenciabrasil.ebc.com.br/en/geral/noticia/2015-11/towns-located-along-rio-doce-river-cut-water-supply</a></li><li>Esri World Imagery (Maxar, Earthstar Geographics): <a href="https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9">https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9</a></li><li>OpenStreetMap (hidrografía y límites comunales/municipales): <a href="https://www.openstreetmap.org/copyright">https://www.openstreetmap.org/copyright</a></li><li>U.S. EPA Flint Drinking Water Response: <a href="https://www.epa.gov/flint">https://www.epa.gov/flint</a></li><li>CDC Flint Water Crisis: <a href="https://www.cdc.gov/nceh/casper/pdf-html/flint_water_crisis_pdf.html">https://www.cdc.gov/nceh/casper/pdf-html/flint_water_crisis_pdf.html</a></li></ul>
+      </div>
+      <div class="card download-card" data-ro-download-card="bottom">
+  <form class="form-grid download-form" data-ro-download-form="bottom" novalidate>
+    <div class="pdf-cta">
+      <svg class="pdf-icon" viewBox="0 0 32 40" aria-hidden="true" focusable="false"><path fill="#dc2626" d="M4 0h16l8 8v32H4V0z"/><path fill="#b91c1c" d="M20 0v8h8z"/><rect x="7" y="22" width="18" height="10" rx="1.5" fill="#fff"/><text x="16" y="29.4" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="7.2" font-weight="700" fill="#dc2626">PDF</text></svg>
+      <div>
+        <div class="section-kicker">PDF</div>
+        <h2>Estudio en PDF</h2>
+        <p class="section-sub">Si quieres obtener la comparativa de precios de filtros de RO e instaladores ingresa tu email.</p>
+      </div>
+    </div>
+    <input type="hidden" name="access_key" value="f78f387c-5f7e-4a5e-8c09-cbc725cfe26c">
+    <input type="hidden" name="subject" value="Estudio Mercado RO Santiago - Descarga PDF">
+    <input type="hidden" name="source" value="Estudio Mercado RO Santiago - Descarga PDF">
+    <input type="hidden" name="message" value="Solicitud de descarga del PDF. Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026).">
+    <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+    <div class="frow-2">
+      <label>
+        <span>Nombre</span>
+        <input type="text" name="name" id="name-bottom" autocomplete="name" maxlength="120" />
+      </label>
+      <label>
+        <span>Correo electrónico</span>
+        <input type="email" name="email" id="email-bottom" autocomplete="email" inputmode="email" maxlength="254" placeholder="correo@ejemplo.com" required />
+      </label>
+    </div>
+    <label class="consent">
+      <input type="checkbox" name="consentimiento" id="consentimiento-bottom" value="Acepto recibir comunicaciones comerciales y novedades por correo electrónico." required aria-describedby="consent-note-bottom" />
+      <span>Acepto recibir comunicaciones comerciales y novedades por correo electrónico.</span>
+    </label>
+    <p id="consent-note-bottom" class="muted consent-note">Podemos darnos de baja en cualquier momento respondiendo a cualquiera de estos correos.</p>
+    <div class="row-actions">
+      <button type="submit" class="btn submit-btn"><svg class="pdf-icon" viewBox="0 0 32 40" aria-hidden="true" focusable="false"><path fill="#dc2626" d="M4 0h16l8 8v32H4V0z"/><path fill="#b91c1c" d="M20 0v8h8z"/><rect x="7" y="22" width="18" height="10" rx="1.5" fill="#fff"/><text x="16" y="29.4" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="7.2" font-weight="700" fill="#dc2626">PDF</text></svg><span>Descargar estudio en PDF</span></button>
+      <span class="form-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+  <div class="download-ready" hidden>
+    <h2>El PDF está listo para descargar</h2>
+    <p>Si la descarga no empieza sola, podemos usar el botón.</p>
+    <div class="row-actions">
+      <a class="btn pdf-link" href="/revision-mercado-osmosis-inversa-santiago-dic2026.pdf" data-media-file="revision-mercado-osmosis-inversa-santiago-dic2026.pdf" download="revision-mercado-osmosis-inversa-santiago-dic2026.pdf"><svg class="pdf-icon" viewBox="0 0 32 40" aria-hidden="true" focusable="false"><path fill="#dc2626" d="M4 0h16l8 8v32H4V0z"/><path fill="#b91c1c" d="M20 0v8h8z"/><rect x="7" y="22" width="18" height="10" rx="1.5" fill="#fff"/><text x="16" y="29.4" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="7.2" font-weight="700" fill="#dc2626">PDF</text></svg><span>Descargar estudio en PDF</span></a>
+    </div>
+    <p>Si compramos un sistema de ósmosis inversa, podemos compartir el modelo, el precio pagado y cómo fue la instalación o la mantención desde la <a href="/contact">página de contacto</a>.</p>
+  </div>
+  <noscript>
+    <p class="note">Para descargar el PDF hace falta JavaScript activado en el navegador.</p>
+  </noscript>
+</div>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="footer-inner">
+    <span class="footer-name">Vicente Matus, PhD</span>
+    <span data-es="IDeTIC · ULPGC · Las Palmas de Gran Canaria, España">IDeTIC · ULPGC · Las Palmas de Gran Canaria, Spain</span>
+    <div class="footer-links">
+      <a href="/blog">Blog</a>
+      <a href="/contact"><span data-es="Contacto">Contact</span></a>
+    </div>
+    <span class="footer-copy" data-es="&copy; Vicente Matus, IDeTIC-ULPGC, España">&copy; Vicente Matus, IDeTIC-ULPGC, Spain</span>
+  </div>
+</footer>
+<script>window.BLOG_MEDIA_BASE = "";</script>
+<script src="/scripts/site-lang.js"></script>
+<script src="/scripts/blog-download.js"></script>
+</body>
+</html>
