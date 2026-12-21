@@ -109,7 +109,7 @@ Si confiamos en el agua potable municipal sin verificarla ni tratarla en el punt
 
 La ósmosis inversa residencial es una tecnología de membrana probada para reducir metales pesados disueltos, entre ellos manganeso y plomo, y otros contaminantes disueltos en el punto de consumo. El resultado depende del equipo, de la instalación y de la mantención. No sustituye la información de la sanitaria ni de la SISS. Nos agrega una barrera en el punto donde consumimos el agua.
 
-![Fotografía real de un sistema residencial de ósmosis inversa instalado dentro del mueble bajo un fregadero de cocina de doble cubeta, junto al sifón y las conexiones de agua.](media/blog/santiago-agua/osmosis-inversa-bajo-fregadero.jpg "Instalación doméstica real de un sistema de ósmosis inversa dentro del mueble bajo un fregadero de cocina, junto al desagüe y la toma de agua fría. Fuente: Fanti Salms, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Under-sink_Water_Filter_System.jpg) (2023), licencia CC BY-SA 4.0.")
+![Fotografía de una instalación real de un sistema residencial de ósmosis inversa bajo un fregadero, con sus tres vasos de prefiltración, etapa de membrana, estanque presurizado y grifo dedicado sobre la cubierta.](media/blog/santiago-agua/osmosis-inversa-bajo-fregadero.jpg "Instalación doméstica real de un sistema de ósmosis inversa de 5 etapas bajo el fregadero: vasos de prefiltración a la izquierda, estanque presurizado al fondo y grifo dedicado sobre la cubierta. Fotografía: Vicente Matus.")
 
 ## Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026)
 
@@ -162,4 +162,3 @@ Supuestos de recambio autogestionado para formato estándar de 10 pulgadas (3 a�
 - OpenStreetMap (hidrografía y límites comunales/municipales): [https://www.openstreetmap.org/copyright](https://www.openstreetmap.org/copyright)
 - U.S. EPA Flint Drinking Water Response: [https://www.epa.gov/flint](https://www.epa.gov/flint)
 - CDC Flint Water Crisis: [https://www.cdc.gov/nceh/casper/pdf-html/flint_water_crisis_pdf.html](https://www.cdc.gov/nceh/casper/pdf-html/flint_water_crisis_pdf.html)
-- Fanti Salms, Wikimedia Commons (2023), *Under-sink Water Filter System.jpg* (CC BY-SA 4.0): [https://commons.wikimedia.org/wiki/File:Under-sink_Water_Filter_System.jpg](https://commons.wikimedia.org/wiki/File:Under-sink_Water_Filter_System.jpg)
