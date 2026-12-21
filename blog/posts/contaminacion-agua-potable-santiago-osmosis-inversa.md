@@ -109,7 +109,7 @@ Si confiamos en el agua potable municipal sin verificarla ni tratarla en el punt
 
 La ósmosis inversa residencial es una tecnología de membrana probada para reducir metales pesados disueltos, entre ellos manganeso y plomo, y otros contaminantes disueltos en el punto de consumo. El resultado depende del equipo, de la instalación y de la mantención. No sustituye la información de la sanitaria ni de la SISS. Nos agrega una barrera en el punto donde consumimos el agua.
 
-![Fotografía de una instalación real de un sistema residencial de ósmosis inversa bajo un fregadero, con sus tres vasos de prefiltración, etapa de membrana, estanque presurizado y grifo dedicado sobre la cubierta.](media/blog/santiago-agua/osmosis-inversa-bajo-fregadero.jpg "Instalación doméstica real de un sistema de ósmosis inversa de 5 etapas bajo el fregadero: vasos de prefiltración a la izquierda, estanque presurizado al fondo y grifo dedicado sobre la cubierta. Fotografía: Vicente Matus.")
+![Fotografía de una instalación real de un sistema residencial de ósmosis inversa bajo un lavaplatos, con sus tres vasos de prefiltración, etapa de membrana, estanque presurizado y salida dedicada sobre la cubierta.](media/blog/santiago-agua/osmosis-inversa-bajo-fregadero.jpg "Instalación doméstica real de un sistema de ósmosis inversa de 5 etapas bajo el lavaplatos: vasos de prefiltración a la izquierda, estanque presurizado al fondo para asegurar flujo constante y salida dedicada de agua purificada sobre la cubierta. Fotografía: Vicente Matus.")
 
 ## Revisión del mercado de ósmosis inversa residencial en Santiago (diciembre 2026)
 
