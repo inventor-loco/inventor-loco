@@ -122,11 +122,34 @@ function renderFigure(alt, href, caption) {
   return `<figure><img src="${src}" alt="${escapeHtml(alt)}">${captionHtml}</figure>`;
 }
 
+function slugifyHeading(text) {
+  const slug = String(text)
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+  return slug || 'seccion';
+}
+
+function uniqueHeadingId(text, usedIds) {
+  const base = slugifyHeading(text);
+  let id = base;
+  let n = 2;
+  while (usedIds.has(id)) {
+    id = `${base}-${n}`;
+    n += 1;
+  }
+  usedIds.add(id);
+  return id;
+}
+
 function renderMarkdown(markdown) {
   const lines = markdown.replace(/\r\n/g, '\n').split('\n');
   const out = [];
   let para = [];
   let list = null;
+  const usedIds = new Set();
 
   function flushPara() {
     if (!para.length) return;
@@ -159,7 +182,8 @@ function renderMarkdown(markdown) {
     if (heading) {
       flushAll();
       const level = heading[1].length;
-      out.push(`<h${level}>${inline(heading[2])}</h${level}>`);
+      const id = uniqueHeadingId(heading[2], usedIds);
+      out.push(`<h${level} id="${escapeHtml(id)}">${inline(heading[2])}</h${level}>`);
       continue;
     }
     const figure = line.trim().match(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)$/);
